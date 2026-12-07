@@ -5,6 +5,15 @@
     <link>https://github.com/be-liever95/salah-bar</link>
     <description>Salah Bar updates</description>
     <item>
+      <title>Salah Bar 2.42.0</title>
+      <pubDate>Mon, 07 Dec 2026 20:11:46 +0300</pubDate>
+      <sparkle:version>823</sparkle:version>
+      <sparkle:shortVersionString>2.42.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>📚 Library: classical books to download and read offline (Riyad as-Salihin, al-Adhkar, al-Hikam, ash-Shama’il, the Sira, Stories of the Prophets, Rumi’s Masnavi and more), and your own EPUB, PDF, Word, text and Markdown books to import. More → Library.</li><li>📜 Hadith library: ten hadith collections and hadith by topic with their explanations, to read, search and save. More → Hadith.</li><li>📻 Quran radio: live Quran stations from mp3quran.net, with a sleep timer.</li><li>🔁 Hifz lessons: build up one ayah at a time, your turn to recite, and hide the text.</li><li>🔊 The adhan on Amazon Echo, Google Nest, Chromecast and Sonos speakers, with your own recording or one of Salah Bar’s. Settings → Smart Home.</li><li>🔗 A webhook for Home Assistant and Node-RED at prayer times.</li><li>🕌 Your mosque’s adhan times in place of the calculated ones (off by default; Settings → Iqama).</li><li>✨ What’s new shows all of this once after the update.</li></ul>]]></description>
+      <enclosure url="https://github.com/be-liever95/salah-bar/releases/download/v2.42.0/Salah-Bar-2.42.0.dmg" sparkle:edSignature="j+oZ/tPD5v4tIqlLHVjJJiSRnjlbJBH+D0oQa3lOgNReji+uWMUQ9T9IhhhC/1KZ+tJdwELWidb0DnB+Hj3EBg==" length="80519951" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Salah Bar 2.41.0</title>
       <pubDate>Mon, 23 Nov 2026 16:18:52 +0300</pubDate>
       <sparkle:version>690</sparkle:version>

@@ -1,11 +1,13 @@
 # Dasar Privasi Salah Bar
 
-*Kemas kini terakhir: 15 November 2026*
+*Kemas kini terakhir: 7 Disember 2026*
 
 **Ringkasnya: Salah Bar tidak mengumpul apa-apa.** Tiada akaun, tiada
 analitik, tiada iklan dan tiada penjejakan. Tetapan anda, lokasi anda dan log
 solat anda kekal di peranti anda sendiri. Pembangun tidak pernah menerima
 sebarang data anda.
+
+**Amazon Echo** (Mac dan iPhone; tiada apa yang dihantar sehingga anda memautkan Echo di Tetapan → Rumah Pintar → Amazon Echo): Echo tidak boleh mengambil audio daripada Mac atau telefon anda, jadi Salah Bar menghantar waktu azan akan datang bagi bandar yang anda pilih untuk Echo, dan azan mana yang dimainkan (rakaman anda sendiri, jika anda memilihnya), ke pelayan Salah Bar sendiri di Cloudflare, yang memulakan azan pada Echo anda melalui kemahiran Alexa Salah Bar. Inilah satu-satunya keadaan pelayan pembangun menerima data anda. Apa yang disimpannya, apa yang diterima Amazon dan cara memadamnya: [Adhan on Amazon Echo](https://salah-bar.com/privacy/#alexa). *Nyahpaut* memadam semuanya.
 
 Dasar ini merangkumi Salah Bar untuk Mac, dan Salah Bar untuk iPhone, iPad dan
 Apple Watch (aplikasi yang sama, akan tiba di App Store).
@@ -130,6 +132,15 @@ Apple Watch (aplikasi yang sama, akan tiba di App Store).
   segeraknya sendiri dalam Drive anda, untuk menyegerakkan peranti anda, dan
   tidak pernah menggunakannya untuk perkara lain atau memberikannya kepada
   sesiapa.
+- **Pembesar suara** (Mac, dimatikan sehingga anda menghidupkannya). *Tetapan
+  → Pemberitahuan → Pembesar suara* mencari pembesar suara Google Cast dan
+  Sonos dalam rangkaian rumah anda dan memainkan azan padanya. Bagi setiap
+  azan, Mac menyediakan fail audio itu sahaja dalam rangkaian anda pada alamat
+  yang mengandungi bahagian rawak, dan pembesar suara mengambilnya daripada
+  Mac; pembesar suara tidak menerima apa-apa selain nama solat sebagai tajuk.
+  Tiada apa-apa yang melalui internet atau sampai kepada pembangun. Pembesar
+  suara yang anda pilih dan bila setiap satu kali terakhir dimainkan kekal
+  pada Mac itu.
 
 ## Yang melalui internet
 
@@ -144,13 +155,15 @@ permintaan web, ia melihat alamat IP peranti anda.
 | **Apple Maps** | Apabila anda mencari bandar dalam Tetapan, dan apabila anda membuka *Masjid berdekatan* di sebelah Kiblat | Teks yang anda taip, atau lokasi anda, untuk mencari bandar itu atau masjid di sekitarnya (dasar privasi Apple terpakai) |
 | **Open-Meteo** (api.open-meteo.com) | Hanya apabila *Tunjukkan cuaca* dihidupkan (Tetapan → Penampilan): apabila anda menghidupkannya, kemudian paling kerap setiap 30 minit semasa aplikasi dibuka | Lokasi anda yang dibundarkan kepada 0.1° (kira-kira 10 km), untuk mendapatkan cuaca semasa di situ; tiada apa-apa lagi dihantar bersamanya |
 | **Harga emas dan perak** (cdn.jsdelivr.net, latest.currency-api.pages.dev: API mata wang percuma fawazahmed0) | Hanya apabila *Dapatkan harga dari internet* dihidupkan (helaian zakat; hidup secara lalai): apabila anda membuka helaian zakat, paling kerap setiap 6 jam | Permintaan senarai harga emas dan perak hari itu, setiap satu dalam semua mata wang sekali gus; tiada apa-apa tentang anda, mata wang anda atau helaian anda dihantar |
-| **mp3quran.net** | Hanya apabila anda menggunakan pemain Al-Quran, Mushaf atau mod Hifz | Permintaan untuk senarai qari (paling banyak sekali seminggu), untuk surah yang anda mainkan atau muat turun, dan untuk masa ayat yang menyerlahkan ayat yang sedang dibaca |
+| **mp3quran.net** | Hanya apabila anda menggunakan pemain Al-Quran, Mushaf, mod Hifz atau Radio | Permintaan untuk senarai qari (paling banyak sekali seminggu), untuk surah yang anda mainkan atau muat turun, dan untuk masa ayat yang menyerlahkan ayat yang sedang dibaca; dalam Radio, senarai stesen (paling banyak sekali seminggu, apabila anda membuka Radio) dan stesen yang anda dengar, distrim daripada qurango.net milik mereka |
 | **EveryAyah.com** | Hanya dalam mod Hifz, untuk qari yang mp3quran.net tiada masa ayatnya | Permintaan untuk ayat yang anda ulang, satu fail bagi setiap ayat |
 | **Quran for Android** (android.quran.com, files.quran.app) | Hanya apabila anda memilih terjemahan atau tafsir dalam Mushaf, atau gaya halaman cetak (Madani, Shamarly, IndoPak) | Permintaan untuk fail terjemahan itu atau imej halaman itu, dimuat turun sekali |
 | **hisnmuslim.com** | Hanya apabila anda memainkan doa (tetingkap Doa, tab Zikir, *Dengar* pada kad zikir, atau zikir pagi dan petang) atau memuat turun doa untuk kegunaan luar talian | Permintaan untuk rakaman yang anda mainkan atau muat turun (rakaman Hamad al-Duraihim, qari lalai) |
 | **IslamHouse.com** dan **archive.org** | Hanya apabila anda memilih qari doa yang lain (Sulayman al-Shuwaihi dan Walid Abu Ziyad daripada IslamHouse; Abu Ahmad al-Shaydhmi dan qari aplikasi Dua & Zikr daripada archive.org) dan memainkan atau memuat turun rakaman mereka | Permintaan untuk fail rakaman |
 | **Wikimedia Commons** (upload.wikimedia.org) | Hanya apabila anda memainkan nama daripada Asmaul Husna (atau kad nama hari ini) atau memuat turun nama-nama itu untuk luar talian | Permintaan untuk rakaman yang anda mainkan atau muat turun |
 | **GitHub** | Apabila anda menambah azan daripada pustaka dalam talian; dan, dalam versi Mac yang dimuat turun daripada GitHub, apabila ia menyemak kemas kini (setiap 6 jam, dengan pengemas kini Sparkle) | Permintaan untuk fail azan (daripada keluaran GitHub projek ini), atau untuk suapan (feed) kemas kini |
+| **Pustaka hadis** (GitHub: keluaran `hadith-data` projek ini) | Hanya apabila anda membuka Hadis (Lagi → Hadis, atau Hadis… dalam menu Mac): senarai failnya, paling kerap seminggu sekali; serta hadis pilihan atau kitab yang anda pilih untuk dimuat turun | Permintaan untuk fail tersebut (hadis pilihan HadeethEnc.com dan kitab-kitab fawazahmed0, disalin ke keluaran projek ini); tiada apa-apa tentang anda dihantar, dan carian berlaku pada peranti anda |
+| **Perpustakaan Islam** (GitHub: keluaran `library-data` projek ini) | Hanya apabila anda membuka Perpustakaan (Lagi → Perpustakaan, atau Perpustakaan… dalam menu Mac): senarai bukunya, paling kerap seminggu sekali; dan buku yang anda pilih untuk dimuat turun | Permintaan untuk fail tersebut (buku-buku, disalin ke keluaran projek ini dengan izin pemegang haknya); tiada maklumat tentang anda dihantar, dan carian dibuat pada peranti anda. Penanda, nota dan kedudukan bacaan hanya berpindah melalui penyegerakan yang anda hidupkan |
 | **Laman web masjid anda** (pautan yang anda berikan) atau **islamic.app** (api.islamic.app) | Hanya apabila *Waktu iqamah dari masjid anda* dihidupkan (Seting → Iqamah): apabila anda menyimpan pautan, apabila anda mengetik *Muat semula sekarang*, dan seminggu sekali | Permintaan jadual iqamah pada pautan itu (atau masjid itu di islamic.app); tiada apa-apa lagi dihantar |
 | **Diyanet** (dinhizmetleri.diyanet.gov.tr; www.turkiye.gov.tr), **DITIB** (www.ditib.de), **JAIS** (e-khutbah.jais.gov.my), **JAKIM** (www.islam.gov.my), **Kementerian Wakaf Kuwait** (www.awqaf.gov.kw, content.awqaf.gov.kw), **Kementerian Habous Maghribi** (www.habous.gov.ma), **Islamic Network** (sermons.islamic.network, cdn.islamic.network: the UAE's) | Hanya untuk *Khutbah minggu ini* pada iPhone: apabila anda membukanya, dan apabila Hari Ini memaparkan kadnya pada hari Khamis atau Jumaat, untuk negara yang diikutinya (yang anda pilih, atau negara bandar yang dipaparkan, ditentukan pada telefon anda); dan apabila anda membuka teks khutbah (bagi JAKIM dan Kuwait, halaman khutbah itu dahulu, untuk mencari PDFnya), fail Word atau rakamannya | Permintaan senarai khutbah pihak berkuasa itu dan fail yang anda buka atau muat turun; tiada apa-apa tentang anda atau lokasi anda. Halaman Mesir dan Singapura dibuka dalam paparan pelayar Salah Bar sendiri, seperti mana-mana laman web yang anda lawati |
 | **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Hanya apabila *Segerakkan dengan Google Drive* dihidupkan: semasa anda log masuk, dan pada setiap penyegerakan | Log masuk anda, pada halaman Google sendiri, dan fail segerak yang diterangkan di atas, ke dan dari Drive anda sendiri |
@@ -170,6 +183,8 @@ Apa yang anda lakukan di sana tertakluk kepada dasar privasi mereka; Salah Bar
 sendiri tidak menghantar apa-apa.
 
 **Cuaca** (dimatikan sehingga anda menghidupkannya, pada setiap peranti). Langit di belakang solat seterusnya dan dalam widget dikira pada peranti daripada waktu solat. Jika anda menghidupkan *Tunjukkan cuaca* (Tetapan → Penampilan), Salah Bar terlebih dahulu memberitahu apa yang akan dihantar, kemudian meminta cuaca semasa daripada Open-Meteo (open-meteo.com) bagi lokasi anda yang dibundarkan kepada 0.1° (kira-kira 10 km), paling kerap setiap 30 minit semasa aplikasi dibuka (pada Mac, selagi ia berjalan), tanpa akaun, kunci, kuki atau pengecam. Jawapannya (awan, hujan, salji…) kekal pada peranti dan dikongsi dengan widgetnya. Mematikan suis menghentikan permintaan dan memadam jawapan terakhir. Terma dan dasar privasi Open-Meteo terpakai pada permintaan itu; data cuacanya berlesen CC BY 4.0. Di App Store ini diisytiharkan sebagai Lokasi Anggaran, tidak dipautkan kepada anda, tidak digunakan untuk penjejakan, untuk Fungsi Aplikasi, dan hanya selagi suis dihidupkan.
+
+**Webhook** (Mac, Tetapan → Lanjutan → Webhook) dimatikan secara lalai: apabila anda menghidupkannya, Salah Bar menghantar nama solat, waktunya dan iqamah, bandar serta tarikh Hijrah ke satu alamat yang anda masukkan, pada waktu solat, pada peringatan sebelumnya dan apabila azan bermula dan berhenti. Alamat itu mesti berada dalam rangkaian anda sendiri melainkan anda menghidupkan *Benarkan alamat internet*; pembangun tidak pernah melihatnya.
 
 ## Label privasi App Store
 

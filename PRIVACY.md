@@ -1,12 +1,14 @@
 # Salah Bar Privacy Policy
 
-*Last updated: 15 November 2026*
+*Last updated: 7 December 2026*
 
 **In short: Salah Bar collects nothing.** There are no accounts, no analytics, no
 ads and no tracking. Your settings, your location and your prayer log stay on
 your own devices. The developer never receives any of your data. The one
 exception, off until you turn it on, is the weather: then your location,
 rounded to about 10 km, goes to Open-Meteo (see below).
+
+**Amazon Echo** (Mac and iPhone; nothing is sent until you link an Echo in Settings → Smart Home → Amazon Echo): an Echo can't take audio from your Mac or phone, so Salah Bar sends the coming adhan times for the city you chose for the Echos, and which adhan to play (your own recording, if you chose one), to Salah Bar's own server on Cloudflare, which starts the adhan on your Echos through Salah Bar's Alexa skill. This is the one case where the developer's server receives your data. What it keeps, what Amazon gets and how to delete it: [Adhan on Amazon Echo](https://salah-bar.com/privacy/#alexa). *Unlink* deletes it.
 
 This policy covers Salah Bar for Mac, and Salah Bar for iPhone, iPad and
 Apple Watch (the same app, coming to the App Store).
@@ -116,6 +118,13 @@ English · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [ار
   including the Limited Use requirements: it only reads and writes its own sync
   file in your Drive, to sync your devices, and never uses it for anything else
   or passes it to anyone.
+- **Speakers** (Mac, off until you turn it on). *Settings → Notifications →
+  Speakers* finds the Google Cast and Sonos speakers on your home network and
+  plays the adhan on them. For each adhan the Mac offers that one audio file
+  on your network at an address with a random part, and the speaker fetches it
+  from the Mac; the speaker gets nothing else but the prayer's name as the
+  title. Nothing goes over the internet or to the developer. Which speakers
+  you chose, and when each last played, stay on that Mac.
 
 ## What goes over the internet
 
@@ -130,13 +139,15 @@ device's IP address.
 | **Apple Maps** | When you search for a city in Settings, and when you open *Nearby mosques* beside the Qibla | The text you type, or your location, to find the city or the mosques around it (Apple's privacy policy applies) |
 | **Open-Meteo** (api.open-meteo.com) | Only with *Show the weather* on (Settings → Appearance): when you turn it on, then at most every 30 minutes while the app is open | Your location rounded to 0.1° (about 10 km), to get the current weather there; nothing else is sent with it |
 | **Gold and silver prices** (cdn.jsdelivr.net, latest.currency-api.pages.dev: the free fawazahmed0 currency API) | Only with *Get prices from the internet* on (the zakat sheet; on by default): when you open the zakat sheet, at most every 6 hours | Requests for the day's gold and silver price lists, each in every currency at once; nothing about you, your currency or your sheet is sent |
-| **mp3quran.net** | Only when you use the Quran player, the Mushaf or Hifz mode | Requests for the reciters list (at most once a week), for the surahs you play or download, and for the ayah timings that highlight the ayah being recited |
+| **mp3quran.net** | Only when you use the Quran player, the Mushaf, Hifz mode or Radio | Requests for the reciters list (at most once a week), for the surahs you play or download, and for the ayah timings that highlight the ayah being recited; with Radio, the stations list (at most once a week, when you open Radio) and the station you listen to, streamed from their own qurango.net |
 | **EveryAyah.com** | Only in Hifz mode, for reciters that mp3quran.net has no ayah timings for | Requests for the ayahs you repeat, one file per ayah |
 | **Quran for Android** (android.quran.com, files.quran.app) | Only when you choose a translation or tafsir in the Mushaf, or a printed page style (Madani, Shamarly, IndoPak) | Requests for that translation's file or those page images, downloaded once |
 | **hisnmuslim.com** | Only when you play a dua (the Duas window, the Dhikr tab, *Listen* on a dhikr card, or the morning and evening adhkar) or download the duas for offline use | Requests for the recordings you play or download (Hamad al-Duraihim's, the default reciter) |
 | **IslamHouse.com** and **archive.org** | Only when you choose another dua reciter (Sulayman al-Shuwaihi and Walid Abu Ziyad from IslamHouse; Abu Ahmad al-Shaydhmi and the Dua & Zikr app's reciter from archive.org) and play or download their recordings | Requests for the recording files |
 | **Wikimedia Commons** (upload.wikimedia.org) | Only when you play a name in the 99 Names (or a name-of-the-day card) or download the names for offline use | Requests for the recordings you play or download |
 | **GitHub** | When you add an adhan from the online library; and, in the Mac version downloaded from GitHub, when it checks for updates (every 6 hours, with the Sparkle updater) | Requests for the adhan file (from this project's GitHub releases), or for the update feed |
+| **The hadith library** (GitHub: this project's `hadith-data` release) | Only when you open Hadith (More → Hadith, or Hadith… in the Mac menu): its list of files, at most once a week; and the selected hadith or a collection you choose to download | Requests for those files (HadeethEnc.com's selected hadith and fawazahmed0's collections, copied to this project's release); nothing about you is sent, and searching happens on your device |
+| **The Islamic library** (GitHub: this project's `library-data` release) | Only when you open Library (More → Library, or Library… in the Mac menu): its list of books, at most once a week; and a book you choose to download | Requests for those files (the books, copied to this project's release with their rights holders' permission); nothing about you is sent, and searching happens on your device. Bookmarks, notes and where you are in a book sync only through the sync you turned on |
 | **Your mosque's website** (the link you give) or **islamic.app** (api.islamic.app) | Only with *Iqama times from your mosque* on (Settings → Iqama): when you save the link, when you tap *Refresh now*, and once a week | A request for the iqama timetable at that link (or that islamic.app mosque); nothing is sent with it |
 | **Diyanet** (dinhizmetleri.diyanet.gov.tr; www.turkiye.gov.tr), **DITIB** (www.ditib.de), **JAIS** (e-khutbah.jais.gov.my), **JAKIM** (www.islam.gov.my), **Kuwait's Ministry of Awqaf** (www.awqaf.gov.kw, content.awqaf.gov.kw), **Morocco's Ministry of Habous** (www.habous.gov.ma), **Islamic Network** (sermons.islamic.network, cdn.islamic.network: the UAE's) | Only for *This week's khutbah* on the iPhone: when you open it, and when Today shows its card on a Thursday or Friday, for the country it follows (the one you chose, or the city on show's, worked out on your phone); and when you open a khutbah's text (for JAKIM and Kuwait, the sermon's own page first, to find its PDF), Word file or recording | A request for that authority's list of khutbahs and for the files you open or download; nothing about you or where you are. Egypt's and Singapore's pages open in Salah Bar's own browser view, like any web page you visit |
 | **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Only with *Sync with Google Drive* on: when you sign in, and at each sync | Your sign-in, on Google's own page, and the sync file described above, to and from your own Drive |
@@ -164,6 +175,13 @@ Pressing **Support Salah Bar** opens Buy Me a Coffee or GitHub Sponsors in
 your browser, and the link to Salah Bar for Android opens Google Play. What
 you do there is covered by their privacy policies; Salah Bar itself sends
 nothing.
+
+**Webhook** (Mac, Settings → Advanced → Webhook) is off by default: when you
+turn it on, Salah Bar sends the prayer's name, its time and iqama, the city
+and the Hijri date to the one address you enter, at prayer times, at the
+reminders before them and when the adhan starts and stops. That address must
+be on your own network unless you turn on *Allow internet addresses*; the
+developer never sees it.
 
 ## App Store privacy labels
 

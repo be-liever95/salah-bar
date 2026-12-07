@@ -57,6 +57,14 @@ The floating Mushaf shows the **Tanzil Quran Text** in the Uthmani script
 `scripts/gen-quran-text.py --uthmani`) under the same terms: verbatim, with
 Tanzil's copyright notice in the file.
 
+On the iPhone and iPad, the Uthmani style sets the Madani pages line by line as in the
+15-line Madani mushaf (King Fahd Complex, 1405 H): where each line ends
+(`app/SalahBar/Resources/mushaf-lines.json`, made by `scripts/gen-mushaf-lines.py`) is from
+Noureddin's **Quran Pages** data (https://github.com/noureddin/quran-pages), dedicated to the
+public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); pages 1 and 2
+and twelve lines where that print differs were set by hand to the Madani print. Only the line
+ends are used, never its page images; the text is still Tanzil's, verbatim.
+
 The floating Mushaf's printed styles show page images and their ayah positions
 from **Quran for Android** (https://github.com/quran/quran_android; files.quran.app):
 the **Madani** pages, the **Mushaf al-Shamarly** (contributed to that project by
@@ -151,6 +159,57 @@ checked against the collections (the Arabic editions of
 [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api)) and duas
 from Hisn al-Muslim (below), with meanings translated for Salah Bar.
 
+## The hadith library (More → Hadith)
+Downloaded on demand from this project's `hadith-data` release, built by
+`scripts/hadith/build.py`; nothing is bundled.
+
+- **Selected hadith by topic**: [HadeethEnc.com](https://hadeethenc.com), the
+  Encyclopedia of Translated Prophetic Hadiths (Rowad Translation Center with
+  IslamHouse), from its per-language CSV files and its categories API. Its terms
+  allow storing the content for offline use and ask that the translated text be
+  kept unchanged, that HadeethEnc.com be credited and its version shown, and that
+  no inappropriate ads be shown with it. The app shows the texts as published,
+  credits HadeethEnc.com with each language's version, and has no ads.
+- **The collections** (al-Bukhari, Muslim, Abu Dawud, at-Tirmidhi, an-Nasa'i,
+  Ibn Majah, the Muwatta, and the Forties of an-Nawawi, the Qudsi and
+  ad-Dehlawi), their books, the graders' verdicts (al-Albani, Shuaib al-Arna'ut,
+  Zubair Ali Zai, Ahmad Shakir, Muhammad Muhyi al-Din Abd al-Hamid and others)
+  and their translations: [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api)
+  (The Unlicense). The Arabic texts are in the public domain. The translations
+  were gathered by that project from the sources listed in its
+  [References.md](https://github.com/fawazahmed0/hadith-api/blob/1/References.md)
+  (for example Muhsin Khan's English al-Bukhari and Abdul Hamid Siddiqui's
+  English Muslim); their translators keep their rights, and any edition can be
+  withdrawn from the release at a rights holder's request.
+
+## The Islamic library's open books (More → Library)
+Downloaded on demand from this project's `library-data` release, built by
+`scripts/library/build.py book` from the configs in `scripts/library/books/`;
+nothing is bundled. Each book file names its source, licence and the changes
+made in its `source` header, and the reader shows its credit line.
+
+- **Arabic classics** (an-Nawawi's *Riyad as-Salihin*, *al-Adhkar* and
+  *at-Tibyan*; Ibn Ata'illah's *al-Hikam*; at-Tirmidhi's *ash-Shama'il*; Ibn
+  Qudama's *Mukhtasar Minhaj al-Qasidin*; at-Tahawi's creed; Ibn Hisham's
+  *Sira*; Ibn Kathir's *Qisas al-Anbiya*): the
+  [OpenITI corpus](https://openiti.org), release 2025.1.9
+  ([github.com/OpenITI/RELEASE](https://github.com/OpenITI/RELEASE/tree/v2025.1.9)),
+  © the KITAB and OpenITI projects, licensed
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Each
+  book names the printed edition its text follows. Converted from OpenITI
+  mARkdown for Salah Bar (headings and print pages kept; metadata, milestones
+  and markup removed; Quran quotations set between ﴿ ﴾; a modern editor's
+  preface left out). The converted files are under the same licence, and are
+  offered free of charge, without ads.
+- **Rumi's *Masnavi I Ma'navi*** in E. H. Whinfield's abridged English (1898,
+  public domain), as transcribed by Wikisource's contributors
+  ([en.wikisource.org](https://en.wikisource.org/wiki/Masnavi_I_Ma%27navi)),
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); converted
+  from Wikisource's HTML for Salah Bar (navigation and edit links removed), and
+  under the same licence.
+- ***The Confessions of al-Ghazzali***, translated by Claud Field (John Murray,
+  1909): in the public domain.
+
 ## Share-card photographs (iPhone and iPad)
 The 30 nature photographs behind the share cards' *Nature* style
 (`app/SalahBar/Resources/CardBackgrounds/card-<name>.jpg`, cropped to 3:4 and
@@ -201,6 +260,11 @@ list bundled with the app comes from the same API. mp3quran.net's policy
 available to everyone, and we allow any visitor or developer to copy any
 material or use any link on the websites". The recordings belong to their
 reciters and producers and are not covered by Salah Bar's license.
+
+Quran radio plays mp3quran.net's live stations, listed by the same API
+(`/api/v3/radios`) and streamed from qurango.net, which the same policy page
+names as one of mp3quran.net's own sites. The programmes belong to their
+reciters, speakers and producers and are not covered by Salah Bar's license.
 
 ## Duas (Hisn al-Muslim)
 The Duas window has the Arabic text and chapters of **Hisn al-Muslim** (Fortress

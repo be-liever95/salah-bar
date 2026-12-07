@@ -1,11 +1,13 @@
 # Datenschutzerklärung von Salah Bar
 
-*Zuletzt aktualisiert: 15. November 2026*
+*Zuletzt aktualisiert: 7. Dezember 2026*
 
 **Kurz gesagt: Salah Bar sammelt nichts.** Keine Konten, keine Analysen, keine
 Werbung und kein Tracking. Deine Einstellungen, dein Standort und dein
 Gebetsprotokoll bleiben auf deinen eigenen Geräten. Der Entwickler erhält nie
 etwas von deinen Daten.
+
+**Amazon Echo** (Mac und iPhone; nichts wird gesendet, bis du einen Echo unter Einstellungen → Smart Home → Amazon Echo verknüpfst): Ein Echo kann keinen Ton von deinem Mac oder Telefon übernehmen, darum sendet Salah Bar die kommenden Adhan-Zeiten für die Stadt, die du für die Echos gewählt hast, und welcher Adhan gespielt wird (deine eigene Aufnahme, wenn du eine gewählt hast), an Salah Bars eigenen Server bei Cloudflare, der den Adhan über Salah Bars Alexa-Skill auf deinen Echos startet. Das ist der einzige Fall, in dem der Server des Entwicklers deine Daten erhält. Was er speichert, was Amazon erhält und wie du es löschst: [Adhan auf Amazon Echo](https://salah-bar.com/privacy/de.html#alexa). *Verknüpfung aufheben* löscht alles.
 
 Diese Erklärung gilt für Salah Bar für den Mac sowie für Salah Bar für iPhone,
 iPad und Apple Watch (dieselbe App, demnächst im App Store).
@@ -139,6 +141,14 @@ iPad und Apple Watch (dieselbe App, demnächst im App Store).
   schreibt in deinem Drive nur seine eigene Sync-Datei, um deine Geräte zu
   synchronisieren, und nutzt sie nie für etwas anderes oder gibt sie an jemanden
   weiter.
+- **Lautsprecher** (Mac, aus, bis du es einschaltest). *Einstellungen →
+  Mitteilungen → Lautsprecher* findet die Google Cast- und Sonos-Lautsprecher
+  in deinem Heimnetz und spielt den Adhan darauf ab. Für jeden Adhan bietet
+  der Mac nur diese eine Audiodatei in deinem Netz an, unter einer Adresse mit
+  einem zufälligen Teil, und der Lautsprecher holt sie vom Mac; er bekommt
+  sonst nur den Namen des Gebets als Titel. Nichts geht ins Internet oder an
+  den Entwickler. Welche Lautsprecher du gewählt hast und wann jeder zuletzt
+  gespielt hat, bleibt auf diesem Mac.
 
 ## Was über das Internet geht
 
@@ -153,13 +163,15 @@ IP-Adresse deines Geräts.
 | **Apple Karten** | Wenn du in den Einstellungen eine Stadt suchst und wenn du neben der Qibla *Moscheen in der Nähe* öffnest | Den Text, den du eingibst, oder deinen Standort, um die Stadt oder die Moscheen in der Umgebung zu finden (es gilt Apples Datenschutzerklärung) |
 | **Open-Meteo** (api.open-meteo.com) | Nur mit eingeschaltetem *Wetter anzeigen* (Einstellungen → Erscheinungsbild): beim Einschalten, dann höchstens alle 30 Minuten, solange die App geöffnet ist | Dein Standort, auf 0,1° (etwa 10 km) gerundet, um das aktuelle Wetter dort abzufragen; sonst wird nichts mitgesendet |
 | **Gold- und Silberpreise** (cdn.jsdelivr.net, latest.currency-api.pages.dev: die kostenlose fawazahmed0-Währungs-API) | Nur mit *Preise aus dem Internet holen* (das Zakat-Blatt; standardmäßig an): wenn du das Zakat-Blatt öffnest, höchstens alle 6 Stunden | Anfragen nach den Gold- und Silberpreislisten des Tages, jede in allen Währungen auf einmal; nichts über dich, deine Währung oder dein Blatt wird gesendet |
-| **mp3quran.net** | Nur wenn du den Koran-Player, den Mushaf oder den Hifz-Modus verwendest | Anfragen für die Rezitatorenliste (höchstens einmal pro Woche), für die Suren, die du abspielst oder herunterlädst, und für die Ayah-Zeitmarken, die die gerade rezitierte Ayah hervorheben |
+| **mp3quran.net** | Nur wenn du den Koran-Player, den Mushaf, den Hifz-Modus oder das Radio verwendest | Anfragen für die Rezitatorenliste (höchstens einmal pro Woche), für die Suren, die du abspielst oder herunterlädst, und für die Ayah-Zeitmarken, die die gerade rezitierte Ayah hervorheben; beim Radio die Senderliste (höchstens einmal pro Woche, wenn du das Radio öffnest) und der Sender, den du hörst, gestreamt von ihrem eigenen qurango.net |
 | **EveryAyah.com** | Nur im Hifz-Modus, für Rezitatoren, für die mp3quran.net keine Ayah-Zeitmarken hat | Anfragen für die Ayat, die du wiederholst, eine Datei pro Ayah |
 | **Quran for Android** (android.quran.com, files.quran.app) | Nur wenn du im Mushaf eine Übersetzung oder einen Tafsir wählst oder einen gedruckten Seitenstil (Madani, Shamarly, IndoPak) | Anfragen für die Datei dieser Übersetzung oder für diese Seitenbilder, einmal heruntergeladen |
 | **hisnmuslim.com** | Nur wenn du eine Dua abspielst (das Dua-Fenster, der Dhikr-Tab, *Anhören* auf einer Dhikr-Karte oder die Morgen- und Abend-Adhkar) oder die Duas zur Offline-Nutzung herunterlädst | Anfragen für die Aufnahmen, die du abspielst oder herunterlädst (die von Hamad al-Duraihim, dem Standard-Rezitator) |
 | **IslamHouse.com** und **archive.org** | Nur wenn du einen anderen Dua-Rezitator wählst (Sulayman al-Shuwaihi und Walid Abu Ziyad von IslamHouse; Abu Ahmad al-Shaydhmi und den Rezitator der App Dua & Zikr von archive.org) und ihre Aufnahmen abspielst oder herunterlädst | Anfragen für die Aufnahmedateien |
 | **Wikimedia Commons** (upload.wikimedia.org) | Nur wenn du einen Namen unter den 99 Namen (oder eine Karte mit dem Namen des Tages) abspielst oder die Namen für offline lädst | Anfragen für die Aufnahmen, die du abspielst oder lädst |
 | **GitHub** | Wenn du einen Adhan aus der Online-Bibliothek hinzufügst; und, in der von GitHub heruntergeladenen Mac-Version, wenn sie nach Updates sucht (alle 6 Stunden, mit dem Sparkle-Updater) | Anfragen für die Adhan-Datei (aus den GitHub-Releases dieses Projekts) oder für den Update-Feed |
+| **Die Hadith-Bibliothek** (GitHub: das Release `hadith-data` dieses Projekts) | Nur wenn du Hadith öffnest (Mehr → Hadith oder Hadith… im Mac-Menü): ihre Dateiliste, höchstens einmal pro Woche; und die ausgewählten Hadithe oder eine Sammlung, die du herunterladen willst | Anfragen für diese Dateien (die ausgewählten Hadithe von HadeethEnc.com und die Sammlungen von fawazahmed0, in das Release dieses Projekts kopiert); nichts über dich wird gesendet, und die Suche läuft auf deinem Gerät |
+| **Die islamische Bibliothek** (GitHub: das Release `library-data` dieses Projekts) | Nur wenn du die Bibliothek öffnest (Mehr → Bibliothek oder Bibliothek… im Mac-Menü): ihre Bücherliste, höchstens einmal pro Woche; und ein Buch, das du herunterladen willst | Anfragen für diese Dateien (die Bücher, mit Erlaubnis ihrer Rechteinhaber in das Release dieses Projekts kopiert); nichts über dich wird gesendet, und die Suche läuft auf deinem Gerät. Lesezeichen, Notizen und deine Lesestelle werden nur über die Synchronisierung übertragen, die du eingeschaltet hast |
 | **Die Website deiner Moschee** (der Link, den du angibst) oder **islamic.app** (api.islamic.app) | Nur wenn *Iqama-Zeiten deiner Moschee* an ist (Einstellungen → Iqama): wenn du den Link sicherst, wenn du auf *Jetzt aktualisieren* tippst, und einmal pro Woche | Eine Anfrage nach dem Iqama-Zeitplan unter diesem Link (oder dieser Moschee auf islamic.app); sonst wird nichts mitgesendet |
 | **Diyanet** (dinhizmetleri.diyanet.gov.tr; www.turkiye.gov.tr), **DITIB** (www.ditib.de), **JAIS** (e-khutbah.jais.gov.my), **JAKIM** (www.islam.gov.my), **Ministerium für religiöse Stiftungen Kuwaits** (www.awqaf.gov.kw, content.awqaf.gov.kw), **Habous-Ministerium Marokkos** (www.habous.gov.ma), **Islamic Network** (sermons.islamic.network, cdn.islamic.network: the UAE's) | Nur für *Chutba dieser Woche* auf dem iPhone: wenn Sie sie öffnen, und wenn Heute donnerstags oder freitags ihre Karte zeigt, für das Land, dem sie folgt (das gewählte oder das der angezeigten Stadt, auf Ihrem Telefon ermittelt); und wenn Sie den Text einer Chutba (bei JAKIM und Kuwait zuerst die Seite der Predigt, um ihr PDF zu finden), die Word-Datei oder die Aufnahme öffnen | Eine Anfrage nach der Chutba-Liste dieser Behörde und nach den Dateien, die Sie öffnen oder laden; nichts über Sie oder Ihren Standort. Die Seiten Ägyptens und Singapurs öffnen sich in Salah Bars eigener Browseransicht wie jede besuchte Webseite |
 | **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Nur wenn *Mit Google Drive synchronisieren* an ist: bei der Anmeldung und bei jeder Synchronisierung | Deine Anmeldung, auf Googles eigener Seite, und die oben beschriebene Sync-Datei, in dein eigenes Drive und aus ihm |
@@ -179,6 +191,8 @@ Google Play. Was du dort tust, fällt unter deren Datenschutzerklärungen; Salah
 Bar selbst sendet nichts.
 
 **Das Wetter** (aus, bis du es einschaltest, auf jedem Gerät einzeln). Der Himmel hinter dem nächsten Gebet und in den Widgets wird auf dem Gerät aus den Gebetszeiten berechnet. Wenn du *Wetter anzeigen* (Einstellungen → Erscheinungsbild) einschaltest, sagt Salah Bar zuerst, was es senden wird, und fragt dann bei Open-Meteo (open-meteo.com) das aktuelle Wetter für deinen auf 0,1° (etwa 10 km) gerundeten Standort ab, höchstens alle 30 Minuten, solange die App geöffnet ist (auf dem Mac, solange sie läuft), ohne Konto, Schlüssel, Cookie oder Kennung. Die Antwort (Wolken, Regen, Schnee …) bleibt auf dem Gerät und wird mit seinen Widgets geteilt. Das Ausschalten beendet die Anfragen und löscht die letzte Antwort. Für die Anfrage gelten die Bedingungen und die Datenschutzerklärung von Open-Meteo; seine Wetterdaten stehen unter CC BY 4.0. Im App Store wird das als ungefährer Standort angegeben, nicht mit dir verknüpft, nicht zum Tracking, für App-Funktionalität, und nur solange der Schalter an ist.
+
+Der **Webhook** (Mac, Einstellungen → Erweitert → Webhook) ist standardmäßig aus: Schaltest du ihn ein, sendet Salah Bar den Namen des Gebets, seine Zeit und die Iqama, die Stadt und das Hidschri-Datum an die eine Adresse, die du eingibst – zu den Gebetszeiten, bei den Erinnerungen davor und wenn der Adhan beginnt und endet. Diese Adresse muss in deinem eigenen Netzwerk liegen, außer du schaltest *Internetadressen erlauben* ein; der Entwickler sieht sie nie.
 
 ## Datenschutz-Labels im App Store
 

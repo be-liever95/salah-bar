@@ -1,10 +1,12 @@
 # Salah Bar Gizlilik Politikası
 
-*Son güncelleme: 15 Kasım 2026*
+*Son güncelleme: 7 Aralık 2026*
 
 **Kısaca: Salah Bar hiçbir veri toplamaz.** Hesap, analiz, reklam ve takip
 yoktur. Ayarlarınız, konumunuz ve namaz kaydınız kendi cihazlarınızda kalır.
 Geliştirici hiçbir verinizi almaz.
+
+**Amazon Echo** (Mac ve iPhone; Ayarlar → Akıllı Ev → Amazon Echo'da bir Echo bağlayana kadar hiçbir şey gönderilmez): Echo, Mac'inizden ya da telefonunuzdan ses alamaz; bu yüzden Salah Bar, Echo'lar için seçtiğiniz şehrin yaklaşan ezan vakitlerini ve hangi ezanın okunacağını (seçtiyseniz kendi kaydınızı) Salah Bar'ın Cloudflare'deki kendi sunucusuna gönderir; sunucu da ezanı Salah Bar'ın Alexa becerisiyle Echo'larınızda başlatır. Geliştiricinin sunucusunun verinizi aldığı tek durum budur. Neyi sakladığı, Amazon'un ne aldığı ve nasıl silineceği: [Amazon Echo'da ezan](https://salah-bar.com/privacy/tr.html#alexa). *Bağlantıyı kaldır* hepsini siler.
 
 Bu politika, Mac için Salah Bar'ı ve iPhone, iPad ve Apple Watch için
 Salah Bar'ı (aynı uygulama, App Store'a geliyor) kapsar.
@@ -123,6 +125,13 @@ Salah Bar'ı (aynı uygulama, App Store'a geliyor) kapsar.
   Policy](https://developers.google.com/terms/api-services-user-data-policy)'ye
   uyar: Drive'ınızda yalnızca kendi eşitleme dosyasını, cihazlarınızı eşitlemek
   için okur ve yazar; onu başka hiçbir şey için kullanmaz ve kimseye vermez.
+- **Hoparlörler** (Mac, siz açana kadar kapalı). *Ayarlar → Bildirimler →
+  Hoparlörler* ev ağınızdaki Google Cast ve Sonos hoparlörlerini bulur ve
+  ezanı onlarda okur. Her ezan için Mac yalnızca o ses dosyasını ağınızda
+  rastgele bir parça içeren bir adreste sunar, hoparlör de dosyayı Mac'ten
+  alır; hoparlöre başlık olarak vaktin adından başka bir şey gitmez. Hiçbir
+  şey internete ya da geliştiriciye gitmez. Hangi hoparlörleri seçtiğiniz ve
+  her birinin en son ne zaman çaldığı o Mac'te kalır.
 
 ## İnternete gidenler
 
@@ -137,13 +146,15 @@ görürler.
 | **Apple Haritalar** | Ayarlar'da bir şehir aradığınızda ve Kıble'nin yanındaki *Yakındaki camiler*'i açtığınızda | Yazdığınız metin veya konumunuz; şehri ya da çevresindeki camileri bulmak için (Apple'ın gizlilik politikası geçerlidir) |
 | **Open-Meteo** (api.open-meteo.com) | Yalnızca *Hava durumunu göster* açıkken (Ayarlar → Görünüm): açtığınızda, sonra uygulama açıkken en fazla 30 dakikada bir | Oradaki güncel hava durumunu almak için 0,1°'ye (yaklaşık 10 km) yuvarlanmış konumunuz; yanında başka hiçbir şey gönderilmez |
 | **Altın ve gümüş fiyatları** (cdn.jsdelivr.net, latest.currency-api.pages.dev: ücretsiz fawazahmed0 döviz API'si) | Yalnızca *Fiyatları internetten al* açıkken (zekât tablosu; varsayılan olarak açık): zekât tablosunu açtığınızda, en fazla 6 saatte bir | Günün altın ve gümüş fiyat listeleri için istekler, her biri tüm para birimlerinde birden; sizinle, para biriminizle ya da tablonuzla ilgili hiçbir şey gönderilmez |
-| **mp3quran.net** | Yalnızca Kuran oynatıcıyı, Mushaf'ı veya Hıfz modunu kullandığınızda | Kâri listesi (en fazla haftada bir), çaldığınız ya da indirdiğiniz sureler ve okunan ayeti vurgulayan ayet zamanlamaları için istekler |
+| **mp3quran.net** | Yalnızca Kuran oynatıcıyı, Mushaf'ı, Hıfz modunu veya Radyo'yu kullandığınızda | Kâri listesi (en fazla haftada bir), çaldığınız ya da indirdiğiniz sureler ve okunan ayeti vurgulayan ayet zamanlamaları için istekler; Radyo'da istasyon listesi (en fazla haftada bir, Radyo'yu açtığınızda) ve dinlediğiniz istasyon, onların kendi qurango.net sunucusundan |
 | **EveryAyah.com** | Yalnızca Hıfz modunda, mp3quran.net'te ayet zamanlaması bulunmayan kâriler için | Tekrar ettiğiniz ayetler için istekler, her ayet için bir dosya |
 | **Quran for Android** (android.quran.com, files.quran.app) | Yalnızca Mushaf'ta bir meal veya tefsir ya da basılı sayfa düzeni (Madani, Shamarly, IndoPak) seçtiğinizde | O mealin dosyası veya o sayfa görselleri için istekler, bir kez indirilir |
 | **hisnmuslim.com** | Yalnızca bir dua çaldığınızda (Dualar penceresi, Zikir sekmesi, bir zikir kartındaki *Dinle* ya da sabah ve akşam zikirleri) veya duaları çevrimdışı kullanım için indirdiğinizde | Çaldığınız ya da indirdiğiniz kayıtlar için istekler (varsayılan kâri Hamad al-Duraihim'in kayıtları) |
 | **IslamHouse.com** ve **archive.org** | Yalnızca başka bir dua kârisi seçtiğinizde (IslamHouse'tan Sulayman al-Shuwaihi ve Walid Abu Ziyad; archive.org'dan Abu Ahmad al-Shaydhmi ve Dua & Zikr uygulamasının kârisi) ve kayıtlarını çaldığınızda ya da indirdiğinizde | Kayıt dosyaları için istekler |
 | **Wikimedia Commons** (upload.wikimedia.org) | Yalnızca Esmâ-i Hüsnâ'dan bir ismi (ya da günün ismi kartını) dinlediğinizde veya isimleri çevrimdışı için indirdiğinizde | Dinlediğiniz ya da indirdiğiniz kayıtlar için istekler |
 | **GitHub** | Çevrimiçi kütüphaneden bir ezan eklediğinizde; ve GitHub'dan indirilen Mac sürümünde güncellemeleri denetlerken (6 saatte bir, Sparkle güncelleyicisiyle) | Ezan dosyası (bu projenin GitHub sürümlerinden) veya güncelleme akışı için istekler |
+| **Hadis kütüphanesi** (GitHub: bu projenin `hadith-data` sürümü) | Yalnızca Hadis'i açtığınızda (Daha fazla → Hadis ya da Mac menüsünde Hadis…): dosya listesi, en fazla haftada bir; ve indirmeyi seçtiğiniz seçme hadisler ya da bir kitap | Bu dosyalar için istekler (HadeethEnc.com'un seçme hadisleri ve fawazahmed0'ın kitapları, bu projenin sürümüne kopyalanmış); sizinle ilgili hiçbir şey gönderilmez, arama cihazınızda yapılır |
+| **İslami kütüphane** (GitHub: bu projenin `library-data` sürümü) | Yalnızca Kütüphane'yi açtığınızda (Daha fazla → Kütüphane ya da Mac menüsünde Kütüphane…): kitap listesi, en fazla haftada bir; ve indirmeyi seçtiğiniz bir kitap | Bu dosyalar için istekler (kitaplar, hak sahiplerinin izniyle bu projenin sürümüne kopyalanmış); sizinle ilgili hiçbir şey gönderilmez, arama cihazınızda yapılır. Yer imleri, notlar ve kitapta kaldığınız yer yalnızca açtığınız eşitlemeyle taşınır |
 | **Caminizin web sitesi** (verdiğiniz bağlantı) veya **islamic.app** (api.islamic.app) | Yalnızca *Kamet vakitleri caminizden* açıkken (Ayarlar → Kamet): bağlantıyı kaydettiğinizde, *Şimdi yenile*'ye dokunduğunuzda ve haftada bir | O bağlantıdaki (veya islamic.app'teki o caminin) kamet çizelgesi için bir istek; yanında hiçbir şey gönderilmez |
 | **Diyanet** (dinhizmetleri.diyanet.gov.tr; www.turkiye.gov.tr), **DITIB** (www.ditib.de), **JAIS** (e-khutbah.jais.gov.my), **JAKIM** (www.islam.gov.my), **Kuveyt Evkaf Bakanlığı** (www.awqaf.gov.kw, content.awqaf.gov.kw), **Fas Vakıflar Bakanlığı** (www.habous.gov.ma), **Islamic Network** (sermons.islamic.network, cdn.islamic.network: the UAE's) | Yalnızca iPhone'daki *Haftanın hutbesi* için: onu açtığınızda ve Bugün ekranı perşembe ya da cuma kartını gösterdiğinde, izlediği ülke için (seçtiğiniz ülke ya da görünen şehrin ülkesi, telefonunuzda belirlenir); ayrıca bir hutbenin metnini (JAKIM ve Kuveyt'te PDF'i bulmak için önce hutbenin kendi sayfası), Word dosyasını ya da ses kaydını açtığınızda | O kurumun hutbe listesi ve açtığınız ya da indirdiğiniz dosyalar için bir istek; sizinle ya da konumunuzla ilgili hiçbir şey gönderilmez. Mısır ve Singapur'un sayfaları, ziyaret ettiğiniz her web sayfası gibi Salah Bar'ın kendi tarayıcı görünümünde açılır |
 | **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Yalnızca *Google Drive ile eşitle* açıkken: oturum açtığınızda ve her eşitlemede | Google'ın kendi sayfasında oturum açmanız ve yukarıda anlatılan eşitleme dosyası, kendi Drive'ınıza ve oradan |
@@ -162,6 +173,8 @@ Orada yaptıklarınız onların gizlilik politikalarına tabidir; Salah Bar'ın
 kendisi hiçbir şey göndermez.
 
 **Hava durumu** (siz açana kadar kapalı, her cihazda ayrı). Sıradaki vaktin ve widget'ların arkasındaki gökyüzü namaz vakitlerinden cihazda hesaplanır. *Hava durumunu göster*'i (Ayarlar → Görünüm) açarsanız Salah Bar önce ne göndereceğini söyler, sonra uygulama açıkken (Mac'te çalıştığı sürece) en fazla 30 dakikada bir, 0,1°'ye (yaklaşık 10 km) yuvarlanmış konumunuz için Open-Meteo'dan (open-meteo.com) güncel hava durumunu ister; hesap, anahtar, çerez veya tanımlayıcı yoktur. Gelen yanıt (bulut, yağmur, kar…) cihazda kalır ve widget'larıyla paylaşılır. Anahtarı kapatmak istekleri durdurur ve son yanıtı siler. İsteğe Open-Meteo'nun koşulları ve gizlilik politikası uygulanır; hava durumu verileri CC BY 4.0'dır. App Store'da bu, size bağlı olmayan, izleme için kullanılmayan, uygulama işlevi için Yaklaşık Konum olarak bildirilir ve yalnızca anahtar açıkken geçerlidir.
+
+**Webhook** (Mac, Ayarlar → Gelişmiş → Webhook) varsayılan olarak kapalıdır: açtığınızda Salah Bar namazın adını, vaktini ve ikametini, şehri ve Hicri tarihi; vakit girdiğinde, vakitten önceki hatırlatmalarda ve ezan başlayıp bittiğinde girdiğiniz tek adrese gönderir. *İnternet adreslerine izin ver* açık değilse bu adres kendi ağınızda olmalıdır; geliştirici onu hiç görmez.
 
 ## App Store gizlilik etiketleri
 
