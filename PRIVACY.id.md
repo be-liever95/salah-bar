@@ -1,11 +1,11 @@
 # Kebijakan Privasi Salah Bar
 
-*Terakhir diperbarui: 7 Desember 2026*
+*Terakhir diperbarui: 13 Desember 2026*
 
-**Singkatnya: Salah Bar tidak mengumpulkan apa pun.** Tidak ada akun, tidak
-ada analitik, tidak ada iklan, dan tidak ada pelacakan. Pengaturan Anda, lokasi
-Anda, dan catatan salat Anda tetap di perangkat Anda sendiri. Pengembang tidak
-pernah menerima data Anda sedikit pun.
+**Singkatnya: tidak ada akun, analitik, iklan, maupun pelacakan.** Pengaturan
+Anda, lokasi Anda, dan catatan salat Anda tetap di perangkat Anda sendiri.
+Pengembang tidak menerima data Anda sedikit pun, kecuali waktu azan yang Anda
+kirim ke server Salah Bar sendiri jika Anda menautkan Amazon Echo (di bawah).
 
 **Amazon Echo** (Mac dan iPhone; tidak ada yang dikirim sampai Anda menautkan Echo di Pengaturan → Rumah Pintar → Amazon Echo): Echo tidak dapat mengambil audio dari Mac atau ponsel Anda, jadi Salah Bar mengirim waktu azan mendatang untuk kota yang Anda pilih bagi Echo, dan azan mana yang diputar (rekaman Anda sendiri, jika Anda memilihnya), ke server Salah Bar sendiri di Cloudflare, yang memulai azan di Echo Anda melalui skill Alexa Salah Bar. Inilah satu-satunya keadaan ketika server pengembang menerima data Anda. Apa yang disimpannya, apa yang diterima Amazon, dan cara menghapusnya: [Adhan on Amazon Echo](https://salah-bar.com/privacy/#alexa). *Putuskan tautan* menghapus semuanya.
 
@@ -198,7 +198,7 @@ dengan Anda atau dikirim ke pengembang.
 
 ## Anak-anak
 
-Salah Bar tidak mengumpulkan data dari siapa pun, termasuk anak-anak.
+Salah Bar tidak punya akun dan tidak meminta informasi pribadi dari siapa pun, termasuk anak-anak. Pengembang tidak menerima data dari siapa pun, selain waktu azan dari Amazon Echo yang ditautkan; profil Amazon Kids tidak dapat memakai skill Alexa.
 
 ## Perubahan
 

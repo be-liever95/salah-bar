@@ -1,12 +1,13 @@
 # Salah Bar Privacy Policy
 
-*Last updated: 7 December 2026*
+*Last updated: 13 December 2026*
 
-**In short: Salah Bar collects nothing.** There are no accounts, no analytics, no
-ads and no tracking. Your settings, your location and your prayer log stay on
-your own devices. The developer never receives any of your data. The one
-exception, off until you turn it on, is the weather: then your location,
-rounded to about 10 km, goes to Open-Meteo (see below).
+**In short: no accounts, no analytics, no ads and no tracking.** Your settings,
+your location and your prayer log stay on your own devices. The developer
+receives none of your data, except the adhan times you send to Salah Bar's own
+server when you link an Amazon Echo (below). The weather is off until you turn
+it on: then your location, rounded to about 10 km, goes to Open-Meteo (see
+below).
 
 **Amazon Echo** (Mac and iPhone; nothing is sent until you link an Echo in Settings → Smart Home → Amazon Echo): an Echo can't take audio from your Mac or phone, so Salah Bar sends the coming adhan times for the city you chose for the Echos, and which adhan to play (your own recording, if you chose one), to Salah Bar's own server on Cloudflare, which starts the adhan on your Echos through Salah Bar's Alexa skill. This is the one case where the developer's server receives your data. What it keeps, what Amazon gets and how to delete it: [Adhan on Amazon Echo](https://salah-bar.com/privacy/#alexa). *Unlink* deletes it.
 
@@ -195,7 +196,7 @@ developer.
 
 ## Children
 
-Salah Bar collects no data from anyone, including children.
+Salah Bar has no accounts and asks no one, including children, for personal information. The developer receives no data from anyone, apart from the adhan times of a linked Amazon Echo; Amazon Kids profiles can't use the Alexa skill.
 
 ## Changes
 

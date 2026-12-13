@@ -1,11 +1,11 @@
 # Política de privacidad de Salah Bar
 
-*Última actualización: 7 de diciembre de 2026*
+*Última actualización: 13 de diciembre de 2026*
 
-**En resumen: Salah Bar no recopila nada.** No hay cuentas, ni analíticas, ni
-anuncios, ni rastreo. Tus ajustes, tu ubicación y tu registro de oraciones se
-quedan en tus propios dispositivos. El desarrollador nunca recibe ninguno de
-tus datos.
+**En resumen: ni cuentas, ni analíticas, ni anuncios, ni rastreo.** Tus ajustes,
+tu ubicación y tu registro de oraciones se quedan en tus propios dispositivos.
+El desarrollador no recibe ninguno de tus datos, salvo las horas del adhan que
+envías al servidor propio de Salah Bar si vinculas un Amazon Echo (abajo).
 
 **Amazon Echo** (Mac e iPhone; no se envía nada hasta que vinculas un Echo en Ajustes → Hogar inteligente → Amazon Echo): un Echo no puede tomar el audio de tu Mac o tu teléfono, así que Salah Bar envía las próximas horas del adhan de la ciudad que elegiste para los Echo, y qué adhan reproducir (tu propia grabación, si elegiste una), al servidor propio de Salah Bar en Cloudflare, que inicia el adhan en tus Echo mediante la skill de Alexa de Salah Bar. Es el único caso en que el servidor del desarrollador recibe tus datos. Qué guarda, qué recibe Amazon y cómo borrarlo: [El adhan en Amazon Echo](https://salah-bar.com/privacy/es.html#alexa). *Desvincular* lo borra todo.
 
@@ -193,7 +193,7 @@ arriba, y nunca se vincula contigo ni se envía al desarrollador.
 
 ## Niños
 
-Salah Bar no recopila datos de nadie, incluidos los niños.
+Salah Bar no tiene cuentas y no pide información personal a nadie, tampoco a menores. El desarrollador no recibe datos de nadie, salvo las horas del adhan de un Amazon Echo vinculado; los perfiles de Amazon Kids no pueden usar la skill de Alexa.
 
 ## Cambios
 

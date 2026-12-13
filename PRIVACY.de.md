@@ -1,11 +1,12 @@
 # Datenschutzerklärung von Salah Bar
 
-*Zuletzt aktualisiert: 7. Dezember 2026*
+*Zuletzt aktualisiert: 13. Dezember 2026*
 
-**Kurz gesagt: Salah Bar sammelt nichts.** Keine Konten, keine Analysen, keine
-Werbung und kein Tracking. Deine Einstellungen, dein Standort und dein
-Gebetsprotokoll bleiben auf deinen eigenen Geräten. Der Entwickler erhält nie
-etwas von deinen Daten.
+**Kurz gesagt: keine Konten, keine Analysen, keine Werbung und kein Tracking.**
+Deine Einstellungen, dein Standort und dein Gebetsprotokoll bleiben auf deinen
+eigenen Geräten. Der Entwickler erhält nichts von deinen Daten, außer den
+Adhan-Zeiten, die du an Salah Bars eigenen Server sendest, wenn du einen Amazon
+Echo verknüpfst (unten).
 
 **Amazon Echo** (Mac und iPhone; nichts wird gesendet, bis du einen Echo unter Einstellungen → Smart Home → Amazon Echo verknüpfst): Ein Echo kann keinen Ton von deinem Mac oder Telefon übernehmen, darum sendet Salah Bar die kommenden Adhan-Zeiten für die Stadt, die du für die Echos gewählt hast, und welcher Adhan gespielt wird (deine eigene Aufnahme, wenn du eine gewählt hast), an Salah Bars eigenen Server bei Cloudflare, der den Adhan über Salah Bars Alexa-Skill auf deinen Echos startet. Das ist der einzige Fall, in dem der Server des Entwicklers deine Daten erhält. Was er speichert, was Amazon erhält und wie du es löschst: [Adhan auf Amazon Echo](https://salah-bar.com/privacy/de.html#alexa). *Verknüpfung aufheben* löscht alles.
 
@@ -203,7 +204,7 @@ verknüpft oder an den Entwickler gesendet.
 
 ## Kinder
 
-Salah Bar sammelt von niemandem Daten, auch nicht von Kindern.
+Salah Bar hat keine Konten und fragt niemanden, auch keine Kinder, nach persönlichen Informationen. Der Entwickler erhält von niemandem Daten, außer den Adhan-Zeiten eines verknüpften Amazon Echo; Amazon-Kids-Profile können den Alexa-Skill nicht nutzen.
 
 ## Änderungen
 

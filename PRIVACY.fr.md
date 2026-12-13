@@ -1,11 +1,12 @@
 # Politique de confidentialité de Salah Bar
 
-*Dernière mise à jour : 7 décembre 2026*
+*Dernière mise à jour : 13 décembre 2026*
 
-**En bref : Salah Bar ne collecte rien.** Pas de compte, pas d’analyse
-d’audience, pas de publicité et pas de pistage. Vos réglages, votre position et
-votre journal de prières restent sur vos propres appareils. Le développeur ne
-reçoit jamais aucune de vos données.
+**En bref : pas de compte, pas d’analyse d’audience, pas de publicité et pas de
+pistage.** Vos réglages, votre position et votre journal de prières restent sur
+vos propres appareils. Le développeur ne reçoit aucune de vos données, sauf les
+heures d’adhan que vous envoyez au serveur de Salah Bar si vous associez un
+Amazon Echo (ci-dessous).
 
 **Amazon Echo** (Mac et iPhone ; rien n'est envoyé tant que vous n'associez pas un Echo dans Réglages → Maison connectée → Amazon Echo) : un Echo ne peut pas prendre le son de votre Mac ou de votre téléphone, donc Salah Bar envoie les prochaines heures d'adhan de la ville choisie pour les Echo, et l'adhan à jouer (votre propre enregistrement, si vous en avez choisi un), au serveur de Salah Bar sur Cloudflare, qui lance l'adhan sur vos Echo par la skill Alexa de Salah Bar. C'est le seul cas où le serveur du développeur reçoit vos données. Ce qu'il conserve, ce que reçoit Amazon et comment le supprimer : [L'adhan sur Amazon Echo](https://salah-bar.com/privacy/fr.html#alexa). *Dissocier* supprime tout.
 
@@ -203,7 +204,7 @@ ci-dessus, et n’est jamais lié à vous ni envoyé au développeur.
 
 ## Enfants
 
-Salah Bar ne collecte de données auprès de personne, enfants compris.
+Salah Bar n’a pas de compte et ne demande d’informations personnelles à personne, y compris aux enfants. Le développeur ne reçoit de données de personne, sauf les heures d’adhan d’un Amazon Echo associé ; les profils Amazon Kids ne peuvent pas utiliser la skill Alexa.
 
 ## Modifications
 

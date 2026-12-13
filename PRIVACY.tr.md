@@ -1,10 +1,11 @@
 # Salah Bar Gizlilik Politikası
 
-*Son güncelleme: 7 Aralık 2026*
+*Son güncelleme: 13 Aralık 2026*
 
-**Kısaca: Salah Bar hiçbir veri toplamaz.** Hesap, analiz, reklam ve takip
-yoktur. Ayarlarınız, konumunuz ve namaz kaydınız kendi cihazlarınızda kalır.
-Geliştirici hiçbir verinizi almaz.
+**Kısaca: hesap, analiz, reklam ve takip yoktur.** Ayarlarınız, konumunuz ve
+namaz kaydınız kendi cihazlarınızda kalır. Geliştirici verilerinizin hiçbirini
+almaz; tek istisna, bir Amazon Echo bağlarsanız Salah Bar'ın kendi sunucusuna
+gönderdiğiniz ezan vakitleridir (aşağıda).
 
 **Amazon Echo** (Mac ve iPhone; Ayarlar → Akıllı Ev → Amazon Echo'da bir Echo bağlayana kadar hiçbir şey gönderilmez): Echo, Mac'inizden ya da telefonunuzdan ses alamaz; bu yüzden Salah Bar, Echo'lar için seçtiğiniz şehrin yaklaşan ezan vakitlerini ve hangi ezanın okunacağını (seçtiyseniz kendi kaydınızı) Salah Bar'ın Cloudflare'deki kendi sunucusuna gönderir; sunucu da ezanı Salah Bar'ın Alexa becerisiyle Echo'larınızda başlatır. Geliştiricinin sunucusunun verinizi aldığı tek durum budur. Neyi sakladığı, Amazon'un ne aldığı ve nasıl silineceği: [Amazon Echo'da ezan](https://salah-bar.com/privacy/tr.html#alexa). *Bağlantıyı kaldır* hepsini siler.
 
@@ -185,7 +186,7 @@ ve geliştiriciye gönderilmez.
 
 ## Çocuklar
 
-Salah Bar, çocuklar dahil kimseden veri toplamaz.
+Salah Bar'da hesap yoktur ve çocuklar dahil hiç kimseden kişisel bilgi istemez. Geliştirici, bağlı bir Amazon Echo'nun ezan vakitleri dışında hiç kimseden veri almaz; Amazon Kids profilleri Alexa becerisini kullanamaz.
 
 ## Değişiklikler
 
