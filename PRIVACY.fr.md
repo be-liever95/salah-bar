@@ -5,10 +5,11 @@
 **En bref : pas de compte, pas d’analyse d’audience, pas de publicité et pas de
 pistage.** Vos réglages, votre position et votre journal de prières restent sur
 vos propres appareils. Le développeur ne reçoit aucune de vos données, sauf les
-heures d’adhan que vous envoyez au serveur de Salah Bar si vous associez un
-Amazon Echo (ci-dessous).
+heures d’adhan que vous envoyez au serveur de Salah Bar si vous associez un Amazon Echo, ou l’adresse de votre Home Assistant et les heures d’adhan si vous connectez Google Home (ci-dessous).
 
-**Amazon Echo** (Mac et iPhone ; rien n'est envoyé tant que vous n'associez pas un Echo dans Réglages → Maison connectée → Amazon Echo) : un Echo ne peut pas prendre le son de votre Mac ou de votre téléphone, donc Salah Bar envoie les prochaines heures d'adhan de la ville choisie pour les Echo, et l'adhan à jouer (votre propre enregistrement, si vous en avez choisi un), au serveur de Salah Bar sur Cloudflare, qui lance l'adhan sur vos Echo par la skill Alexa de Salah Bar. C'est le seul cas où le serveur du développeur reçoit vos données. Ce qu'il conserve, ce que reçoit Amazon et comment le supprimer : [L'adhan sur Amazon Echo](https://salah-bar.com/privacy/fr.html#alexa). *Dissocier* supprime tout.
+**Amazon Echo** (Mac et iPhone ; rien n'est envoyé tant que vous n'associez pas un Echo dans Réglages → Maison connectée → Amazon Echo) : un Echo ne peut pas prendre le son de votre Mac ou de votre téléphone, donc Salah Bar envoie les prochaines heures d'adhan de la ville choisie pour les Echo, et l'adhan à jouer (votre propre enregistrement, si vous en avez choisi un), au serveur de Salah Bar sur Cloudflare, qui lance l'adhan sur vos Echo par la skill Alexa de Salah Bar. Avec Google Home (ci-dessous), c'est le seul cas où le serveur du développeur reçoit vos données. Ce qu'il conserve, ce que reçoit Amazon et comment le supprimer : [L'adhan sur Amazon Echo](https://salah-bar.com/privacy/fr.html#alexa). *Dissocier* supprime tout.
+
+**Google Home avec Home Assistant** (Mac et iPhone ; rien n'est envoyé tant que vous ne le connectez pas dans Réglages → Maison connectée → Google Home) : Google ne permet pas aux applications de jouer leur propre son sur les enceintes Nest depuis internet, donc Salah Bar envoie l'adresse du webhook de votre Home Assistant, les prochaines heures d'adhan de la ville de votre domicile et l'adhan à jouer au même serveur Salah Bar. Le serveur garde l'adresse chiffrée, n'envoie à votre Home Assistant que l'heure et l'enregistrement de chaque adhan peu avant, et tient un court journal des derniers envois pour que l'app puisse montrer s'ils sont arrivés. L'app ne garde de l'adresse que le nom d'hôte. Plus : [L'adhan sur Google Home avec Home Assistant](https://salah-bar.com/privacy/fr.html#google-home). Si vous le retirez dans Salah Bar, le serveur supprime l'adresse et le journal, et aussi les heures d'adhan si aucun Echo n'est associé.
 
 Cette politique couvre Salah Bar pour Mac, ainsi que Salah Bar pour iPhone,
 iPad et Apple Watch (la même app, bientôt sur l’App Store).
@@ -101,7 +102,7 @@ iPad et Apple Watch (la même app, bientôt sur l’App Store).
   vont sur les serveurs d’Apple sous votre compte Apple et la [politique de
   confidentialité d’Apple](https://www.apple.com/legal/privacy/) ; le
   développeur n’y a aucun accès. La version téléchargée depuis GitHub n’a pas
-  d’iCloud.
+  d’iCloud. Vos signets de hadiths, vos signets, surlignages, notes, notes adhésives, collections et positions de lecture de la Bibliothèque, vos invocations favorites et, si *Conserver mes importations dans Google Drive* est activé, la liste de vos livres importés (titres et auteurs) suivent le même chemin.
 - **Le fichier de synchronisation** (toutes les versions, désactivé tant que
   vous ne l’activez pas). *Réglages → Fichier de synchronisation* vous permet
   de conserver un fichier nommé « Salah Bar sync.json » dans le disque cloud
@@ -116,7 +117,7 @@ iPad et Apple Watch (la même app, bientôt sur l’App Store).
   et, pour les sœurs, journal du cycle. Salah Bar ne lit et n’écrit que ce
   seul fichier. Où il va ne regarde que vous et le service que vous avez
   choisi, selon la politique de confidentialité de ce service ; le développeur
-  ne le voit jamais.
+  ne le voit jamais. Il contient aussi vos signets de hadiths, vos signets, surlignages, notes, notes adhésives, collections et positions de lecture de la Bibliothèque, vos invocations favorites et, si *Conserver mes importations dans Google Drive* est activé, la liste de vos livres importés (titres et auteurs).
 - **Google Drive** (toutes les versions, désactivé tant que vous ne l’activez
   pas). *Réglages → Synchronisation → Synchroniser avec Google Drive* vous
   permet de vous connecter avec Google au lieu de choisir un fichier. Salah Bar
@@ -141,7 +142,7 @@ iPad et Apple Watch (la même app, bientôt sur l’App Store).
   Policy](https://developers.google.com/terms/api-services-user-data-policy), y
   compris les exigences d’utilisation limitée : il ne lit et n’écrit que son
   propre fichier de synchronisation dans votre Drive, pour synchroniser vos
-  appareils, et ne l’utilise jamais à autre chose ni ne le transmet à quiconque.
+  appareils, et ne l’utilise jamais à autre chose ni ne le transmet à quiconque. Si vous activez *Réglages → Synchronisation → Conserver mes importations dans Google Drive* (désactivé tant que vous ne le faites pas), Salah Bar conserve aussi dans ce même dossier caché une copie de chaque livre importé, dans son propre format de lecture, avec sa couverture, pour que vos autres appareils puissent le télécharger ; les noms de fichier ne portent aucun titre, et un livre de plus de 50 Mo reste sur l’appareil. Les livres de la bibliothèque de Salah Bar elle-même ne sont jamais envoyés. *Supprimer mes données de Drive* supprime aussi ces livres.
 - **Enceintes** (Mac, désactivé tant que vous ne l’activez pas). *Réglages →
   Notifications → Enceintes* trouve les enceintes Google Cast et Sonos de
   votre réseau domestique et y joue l’adhan. Pour chaque adhan, le Mac propose
@@ -175,7 +176,7 @@ IP de votre appareil.
 | **La bibliothèque islamique** (GitHub : la version `library-data` de ce projet) | Seulement quand vous ouvrez Bibliothèque (Plus → Bibliothèque, ou Bibliothèque… dans le menu du Mac) : sa liste de livres, au plus une fois par semaine ; et un livre que vous choisissez de télécharger | Des requêtes pour ces fichiers (les livres, copiés dans la version de ce projet avec l'autorisation de leurs ayants droit) ; rien sur vous n'est envoyé, et la recherche se fait sur votre appareil. Les signets, les notes et l'endroit où vous en êtes ne passent que par la synchronisation que vous avez activée |
 | **Le site de votre mosquée** (le lien que vous donnez) ou **islamic.app** (api.islamic.app) | Seulement avec *Horaires d'iqama de votre mosquée* activé (Réglages → Iqama) : quand vous enregistrez le lien, quand vous touchez *Actualiser maintenant*, et une fois par semaine | Une requête pour les horaires d'iqama à ce lien (ou de cette mosquée sur islamic.app) ; rien d'autre n'est envoyé |
 | **Diyanet** (dinhizmetleri.diyanet.gov.tr; www.turkiye.gov.tr), **DITIB** (www.ditib.de), **JAIS** (e-khutbah.jais.gov.my), **JAKIM** (www.islam.gov.my), **Ministère des Awqaf du Koweït** (www.awqaf.gov.kw, content.awqaf.gov.kw), **Ministère des Habous du Maroc** (www.habous.gov.ma), **Islamic Network** (sermons.islamic.network, cdn.islamic.network: the UAE's) | Seulement pour *Khutba de la semaine* sur l'iPhone : quand vous l'ouvrez, et quand Aujourd'hui affiche sa carte un jeudi ou un vendredi, pour le pays qu'elle suit (celui que vous avez choisi, ou celui de la ville affichée, déterminé sur votre téléphone) ; et quand vous ouvrez le texte d'une khutba (pour JAKIM et le Koweït, d'abord la page du sermon, pour trouver son PDF), le fichier Word ou l'enregistrement | Une requête pour la liste des khutbas de cette autorité et pour les fichiers que vous ouvrez ou téléchargez ; rien sur vous ni sur votre position. Les pages de l'Égypte et de Singapour s'ouvrent dans la vue navigateur propre à Salah Bar, comme toute page web que vous visitez |
-| **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Seulement avec *Synchroniser avec Google Drive* activé : quand vous vous connectez, et à chaque synchronisation | Votre connexion, sur la page de Google elle-même, et le fichier de synchronisation décrit plus haut, vers et depuis votre propre Drive |
+| **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Seulement avec *Synchroniser avec Google Drive* activé : quand vous vous connectez, et à chaque synchronisation | Votre connexion, sur la page de Google elle-même, et le fichier de synchronisation décrit plus haut, vers et depuis votre propre Drive ; si *Conserver mes importations dans Google Drive* est activé, vos livres importés et leurs couvertures |
 | **L’autorité religieuse de votre pays** (dinhizmetleri.diyanet.gov.tr et sa copie sur e-Devlet www.turkiye.gov.tr, ditib.de, e-khutbah.jais.gov.my) | Seulement avec *Le sermon de la semaine* activé (iPhone, iPad et Android) : à l’ouverture de son écran (au plus une fois par heure), et le jeudi et le vendredi jusqu’à la parution du sermon de la semaine | Une requête pour la liste des sermons de l’autorité, et pour le PDF ou l’enregistrement que vous ouvrez ou téléchargez |
 | **YouTube** (www.youtube.com) | Avec la liste des sermons de Turquie (Diyanet), aux mêmes moments | Une requête pour le flux public de la chaîne YouTube de Salah Bar, afin de trouver la vidéo du sermon de la semaine ; sans compte, clé ni cookies |
 | **Le lecteur de YouTube** (www.youtube-nocookie.com) | Seulement quand vous touchez *Regarder* sur le sermon d’une semaine | La vidéo est lue dans le lecteur à confidentialité renforcée de YouTube, dans l’app ; Salah Bar n’envoie rien sur vous, et la [politique de confidentialité de Google](https://policies.google.com/privacy) s’applique au lecteur |
@@ -204,7 +205,7 @@ ci-dessus, et n’est jamais lié à vous ni envoyé au développeur.
 
 ## Enfants
 
-Salah Bar n’a pas de compte et ne demande d’informations personnelles à personne, y compris aux enfants. Le développeur ne reçoit de données de personne, sauf les heures d’adhan d’un Amazon Echo associé ; les profils Amazon Kids ne peuvent pas utiliser la skill Alexa.
+Salah Bar n’a pas de compte et ne demande d’informations personnelles à personne, y compris aux enfants. Le développeur ne reçoit de données de personne, sauf les heures d’adhan d’un Amazon Echo associé ou de Google Home ; les profils Amazon Kids ne peuvent pas utiliser la skill Alexa.
 
 ## Modifications
 

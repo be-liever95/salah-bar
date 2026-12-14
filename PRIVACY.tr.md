@@ -4,10 +4,11 @@
 
 **Kısaca: hesap, analiz, reklam ve takip yoktur.** Ayarlarınız, konumunuz ve
 namaz kaydınız kendi cihazlarınızda kalır. Geliştirici verilerinizin hiçbirini
-almaz; tek istisna, bir Amazon Echo bağlarsanız Salah Bar'ın kendi sunucusuna
-gönderdiğiniz ezan vakitleridir (aşağıda).
+almaz; istisnalar, bir Amazon Echo bağlarsanız Salah Bar'ın kendi sunucusuna gönderdiğiniz ezan vakitleri ile Google Home'u bağlarsanız gönderdiğiniz Home Assistant adresi ve ezan vakitleridir (aşağıda).
 
-**Amazon Echo** (Mac ve iPhone; Ayarlar → Akıllı Ev → Amazon Echo'da bir Echo bağlayana kadar hiçbir şey gönderilmez): Echo, Mac'inizden ya da telefonunuzdan ses alamaz; bu yüzden Salah Bar, Echo'lar için seçtiğiniz şehrin yaklaşan ezan vakitlerini ve hangi ezanın okunacağını (seçtiyseniz kendi kaydınızı) Salah Bar'ın Cloudflare'deki kendi sunucusuna gönderir; sunucu da ezanı Salah Bar'ın Alexa becerisiyle Echo'larınızda başlatır. Geliştiricinin sunucusunun verinizi aldığı tek durum budur. Neyi sakladığı, Amazon'un ne aldığı ve nasıl silineceği: [Amazon Echo'da ezan](https://salah-bar.com/privacy/tr.html#alexa). *Bağlantıyı kaldır* hepsini siler.
+**Amazon Echo** (Mac ve iPhone; Ayarlar → Akıllı Ev → Amazon Echo'da bir Echo bağlayana kadar hiçbir şey gönderilmez): Echo, Mac'inizden ya da telefonunuzdan ses alamaz; bu yüzden Salah Bar, Echo'lar için seçtiğiniz şehrin yaklaşan ezan vakitlerini ve hangi ezanın okunacağını (seçtiyseniz kendi kaydınızı) Salah Bar'ın Cloudflare'deki kendi sunucusuna gönderir; sunucu da ezanı Salah Bar'ın Alexa becerisiyle Echo'larınızda başlatır. Geliştiricinin sunucusunun verinizi aldığı tek durumlar bu ve Google Home'dur (aşağıda). Neyi sakladığı, Amazon'un ne aldığı ve nasıl silineceği: [Amazon Echo'da ezan](https://salah-bar.com/privacy/tr.html#alexa). *Bağlantıyı kaldır* hepsini siler.
+
+**Home Assistant ile Google Home** (Mac ve iPhone; Ayarlar → Akıllı Ev → Google Home'da bağlayana kadar hiçbir şey gönderilmez): Google, uygulamaların Nest hoparlörlerde internetten kendi seslerini çalmasına izin vermez; bu yüzden Salah Bar, Home Assistant'ınızın webhook adresini, evinizin şehri için yaklaşan ezan vakitlerini ve hangi ezanın okunacağını aynı Salah Bar sunucusuna gönderir. Sunucu adresi şifreli saklar, Home Assistant'ınıza her ezandan biraz önce yalnızca o ezanın vaktini ve kaydını gönderir ve uygulama ulaşıp ulaşmadıklarını gösterebilsin diye son gönderimlerin kısa bir kaydını tutar. Uygulama adresin yalnızca sunucu adını saklar. Ayrıntılar: [Home Assistant ile Google Home'da ezan](https://salah-bar.com/privacy/tr.html#google-home). *Kaldır…* sunucudaki adresi ve kaydı siler; bağlı bir Echo yoksa ezan vakitlerini de.
 
 Bu politika, Mac için Salah Bar'ı ve iPhone, iPad ve Apple Watch için
 Salah Bar'ı (aynı uygulama, App Store'a geliyor) kapsar.
@@ -90,7 +91,7 @@ Salah Bar'ı (aynı uygulama, App Store'a geliyor) kapsar.
   altında ve [Apple'ın gizlilik
   politikası](https://www.apple.com/legal/privacy/) kapsamında Apple'ın
   sunucularına gider; geliştiricinin bunlara erişimi yoktur. GitHub'dan
-  indirilen sürümde iCloud yoktur.
+  indirilen sürümde iCloud yoktur. Hadis yer imleriniz, Kütüphane'deki yer imleriniz, vurgularınız, notlarınız, yapışkan notlarınız, koleksiyonlarınız ve kaldığınız yerler, favori dualarınız ve *İçe Aktardıklarımı Google Drive'da Tut* açıksa içe aktardığınız kitapların listesi (başlıklar ve yazarlar) de aynı yoldan gider.
 - **Eşitleme dosyası** (her sürüm, siz açana kadar kapalı). *Ayarlar →
   Eşitleme dosyası*; Windows, Android, başka bir Mac veya bir iPhone'daki
   Salah Bar aynı verileri paylaşabilsin diye seçtiğiniz bir bulut sürücüsünde
@@ -103,7 +104,7 @@ Salah Bar'ı (aynı uygulama, App Store'a geliyor) kapsar.
   zekât sayfası ve hanımlar için döngü kaydı. Salah Bar yalnızca o tek dosyayı
   okur ve yazar. Dosyanın nereye gittiği, sizinle seçtiğiniz sürücü
   arasındadır ve o hizmetin gizlilik politikasına tabidir; geliştirici onu
-  asla görmez.
+  asla görmez. Ayrıca hadis yer imlerinizi, Kütüphane'deki yer imlerinizi, vurgularınızı, notlarınızı, yapışkan notlarınızı, koleksiyonlarınızı ve kaldığınız yerleri, favori dualarınızı ve *İçe Aktardıklarımı Google Drive'da Tut* açıksa içe aktardığınız kitapların listesini (başlıklar ve yazarlar) tutar.
 - **Google Drive** (her sürüm, siz açana kadar kapalı). *Ayarlar → Eşitleme →
   Google Drive ile eşitle*, dosya seçmek yerine Google ile oturum açmanızı
   sağlar. Salah Bar bunun için Google'dan tek bir izin ister: kendi dosyasını
@@ -125,7 +126,7 @@ Salah Bar'ı (aynı uygulama, App Store'a geliyor) kapsar.
   [Google API Services User Data
   Policy](https://developers.google.com/terms/api-services-user-data-policy)'ye
   uyar: Drive'ınızda yalnızca kendi eşitleme dosyasını, cihazlarınızı eşitlemek
-  için okur ve yazar; onu başka hiçbir şey için kullanmaz ve kimseye vermez.
+  için okur ve yazar; onu başka hiçbir şey için kullanmaz ve kimseye vermez. *Ayarlar → Eşitleme → İçe Aktardıklarımı Google Drive'da Tut*'u açarsanız (siz açana kadar kapalı), Salah Bar aynı gizli klasörde içe aktardığınız her kitabın kendi okuma biçimindeki bir kopyasını kapağıyla birlikte tutar; böylece diğer cihazlarınız onu indirebilir. Dosya adlarında başlık yoktur ve 50 MB'tan büyük bir kitap cihazda kalır. Salah Bar'ın kendi kütüphanesindeki kitaplar asla yüklenmez. *Verilerimi Drive'dan Kaldır* bu kitapları da siler.
 - **Hoparlörler** (Mac, siz açana kadar kapalı). *Ayarlar → Bildirimler →
   Hoparlörler* ev ağınızdaki Google Cast ve Sonos hoparlörlerini bulur ve
   ezanı onlarda okur. Her ezan için Mac yalnızca o ses dosyasını ağınızda
@@ -158,7 +159,7 @@ görürler.
 | **İslami kütüphane** (GitHub: bu projenin `library-data` sürümü) | Yalnızca Kütüphane'yi açtığınızda (Daha fazla → Kütüphane ya da Mac menüsünde Kütüphane…): kitap listesi, en fazla haftada bir; ve indirmeyi seçtiğiniz bir kitap | Bu dosyalar için istekler (kitaplar, hak sahiplerinin izniyle bu projenin sürümüne kopyalanmış); sizinle ilgili hiçbir şey gönderilmez, arama cihazınızda yapılır. Yer imleri, notlar ve kitapta kaldığınız yer yalnızca açtığınız eşitlemeyle taşınır |
 | **Caminizin web sitesi** (verdiğiniz bağlantı) veya **islamic.app** (api.islamic.app) | Yalnızca *Kamet vakitleri caminizden* açıkken (Ayarlar → Kamet): bağlantıyı kaydettiğinizde, *Şimdi yenile*'ye dokunduğunuzda ve haftada bir | O bağlantıdaki (veya islamic.app'teki o caminin) kamet çizelgesi için bir istek; yanında hiçbir şey gönderilmez |
 | **Diyanet** (dinhizmetleri.diyanet.gov.tr; www.turkiye.gov.tr), **DITIB** (www.ditib.de), **JAIS** (e-khutbah.jais.gov.my), **JAKIM** (www.islam.gov.my), **Kuveyt Evkaf Bakanlığı** (www.awqaf.gov.kw, content.awqaf.gov.kw), **Fas Vakıflar Bakanlığı** (www.habous.gov.ma), **Islamic Network** (sermons.islamic.network, cdn.islamic.network: the UAE's) | Yalnızca iPhone'daki *Haftanın hutbesi* için: onu açtığınızda ve Bugün ekranı perşembe ya da cuma kartını gösterdiğinde, izlediği ülke için (seçtiğiniz ülke ya da görünen şehrin ülkesi, telefonunuzda belirlenir); ayrıca bir hutbenin metnini (JAKIM ve Kuveyt'te PDF'i bulmak için önce hutbenin kendi sayfası), Word dosyasını ya da ses kaydını açtığınızda | O kurumun hutbe listesi ve açtığınız ya da indirdiğiniz dosyalar için bir istek; sizinle ya da konumunuzla ilgili hiçbir şey gönderilmez. Mısır ve Singapur'un sayfaları, ziyaret ettiğiniz her web sayfası gibi Salah Bar'ın kendi tarayıcı görünümünde açılır |
-| **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Yalnızca *Google Drive ile eşitle* açıkken: oturum açtığınızda ve her eşitlemede | Google'ın kendi sayfasında oturum açmanız ve yukarıda anlatılan eşitleme dosyası, kendi Drive'ınıza ve oradan |
+| **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Yalnızca *Google Drive ile eşitle* açıkken: oturum açtığınızda ve her eşitlemede | Google'ın kendi sayfasında oturum açmanız ve yukarıda anlatılan eşitleme dosyası, kendi Drive'ınıza ve oradan; *İçe Aktardıklarımı Google Drive'da Tut* açıksa içe aktardığınız kitaplar ve kapakları |
 | **Ülkenizin din işleri kurumu** (dinhizmetleri.diyanet.gov.tr ve e-Devlet'teki kopyası www.turkiye.gov.tr, ditib.de, e-khutbah.jais.gov.my) | Yalnızca *Haftanın hutbesi* açıkken (iPhone, iPad ve Android): ekranını açtığınızda (en çok saatte bir) ve perşembe ile cuma, haftanın hutbesi gelene kadar | Kurumun hutbe listesi için bir istek, açtığınız ya da indirdiğiniz PDF veya ses kaydı için istekler |
 | **YouTube** (www.youtube.com) | Türkiye'nin (Diyanet'in) hutbe listesiyle, aynı zamanlarda | Haftanın hutbe videosunu bulmak için Salah Bar'ın kendi YouTube kanalının herkese açık akışı için bir istek; hesap, anahtar ya da çerez yok |
 | **YouTube oynatıcısı** (www.youtube-nocookie.com) | Yalnızca bir haftanın hutbesinde *İzle*'ye dokunduğunuzda | Video, uygulamanın içinde YouTube'un gelişmiş gizlilik oynatıcısında oynatılır; Salah Bar sizinle ilgili hiçbir şey göndermez, oynatıcıya [Google'ın gizlilik politikası](https://policies.google.com/privacy) uygulanır |
@@ -186,7 +187,7 @@ ve geliştiriciye gönderilmez.
 
 ## Çocuklar
 
-Salah Bar'da hesap yoktur ve çocuklar dahil hiç kimseden kişisel bilgi istemez. Geliştirici, bağlı bir Amazon Echo'nun ezan vakitleri dışında hiç kimseden veri almaz; Amazon Kids profilleri Alexa becerisini kullanamaz.
+Salah Bar'da hesap yoktur ve çocuklar dahil hiç kimseden kişisel bilgi istemez. Geliştirici, bağlı bir Amazon Echo'nun veya Google Home'un ezan vakitleri dışında hiç kimseden veri almaz; Amazon Kids profilleri Alexa becerisini kullanamaz.
 
 ## Değişiklikler
 

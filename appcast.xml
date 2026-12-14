@@ -5,6 +5,15 @@
     <link>https://github.com/be-liever95/salah-bar</link>
     <description>Salah Bar updates</description>
     <item>
+      <title>Salah Bar 2.43.0</title>
+      <pubDate>Mon, 14 Dec 2026 17:56:05 +0300</pubDate>
+      <sparkle:version>928</sparkle:version>
+      <sparkle:shortVersionString>2.43.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>📖 The Mushaf like a book: pages turn like paper, two pages lie open like a mushaf, full screen gives the page the whole screen, and the index takes you to any surah, juz, hizb or page, with reading places and bookmarks.</li><li>📅 Khatma plans and reading statistics: choose when to finish, and Salah Bar gives the day’s pages, marks them in the Mushaf and reminds you.</li><li>📚 New in the Library: tafsir (Fi Zilal al-Quran, as-Sa’di, al-Mukhtasar), the Prophet’s biography ﷺ in eleven languages, and a Turkish shelf (the Mevlid, Yunus Emre, Mehmed Akif).</li><li>🔄 Everything in Google sync: bookmarks, highlights, notes, reading places and counts, and, if you choose, your imported books.</li><li>🏠 The adhan on Google Home through Home Assistant, and the Friday khutbah on your Echo. Settings → Smart Home.</li><li>🧳 Travel mode now ends when you’re back home, even without a new location.</li></ul>]]></description>
+      <enclosure url="https://github.com/be-liever95/salah-bar/releases/download/v2.43.0/Salah-Bar-2.43.0.dmg" sparkle:edSignature="FKAGKoEohHr09fI8i6SNxrQOcoEUoI3a3UfLf5adOIi46uHd+yI9U5vRFTox1/m/VhIrhmYPde0j2b0IBTVYBQ==" length="85620072" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Salah Bar 2.42.0</title>
       <pubDate>Mon, 07 Dec 2026 20:11:46 +0300</pubDate>
       <sparkle:version>823</sparkle:version>

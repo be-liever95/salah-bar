@@ -4,12 +4,13 @@
 
 **In short: no accounts, no analytics, no ads and no tracking.** Your settings,
 your location and your prayer log stay on your own devices. The developer
-receives none of your data, except the adhan times you send to Salah Bar's own
-server when you link an Amazon Echo (below). The weather is off until you turn
+receives none of your data, except the adhan times you send to Salah Bar's own server when you link an Amazon Echo, and your Home Assistant's address and the adhan times when you connect Google Home (below). The weather is off until you turn
 it on: then your location, rounded to about 10 km, goes to Open-Meteo (see
 below).
 
-**Amazon Echo** (Mac and iPhone; nothing is sent until you link an Echo in Settings → Smart Home → Amazon Echo): an Echo can't take audio from your Mac or phone, so Salah Bar sends the coming adhan times for the city you chose for the Echos, and which adhan to play (your own recording, if you chose one), to Salah Bar's own server on Cloudflare, which starts the adhan on your Echos through Salah Bar's Alexa skill. This is the one case where the developer's server receives your data. What it keeps, what Amazon gets and how to delete it: [Adhan on Amazon Echo](https://salah-bar.com/privacy/#alexa). *Unlink* deletes it.
+**Amazon Echo** (Mac and iPhone; nothing is sent until you link an Echo in Settings → Smart Home → Amazon Echo): an Echo can't take audio from your Mac or phone, so Salah Bar sends the coming adhan times for the city you chose for the Echos, and which adhan to play (your own recording, if you chose one), to Salah Bar's own server on Cloudflare, which starts the adhan on your Echos through Salah Bar's Alexa skill. This and Google Home (below) are the only cases where the developer's server receives your data. What it keeps, what Amazon gets and how to delete it: [Adhan on Amazon Echo](https://salah-bar.com/privacy/#alexa). *Unlink* deletes it.
+
+**Google Home through Home Assistant** (Mac and iPhone; nothing is sent until you connect it in Settings → Smart Home → Google Home): Google doesn't let apps play their own sound on Nest speakers from the internet, so Salah Bar sends your Home Assistant's webhook address, the coming adhan times for your home's city and which adhan to play to the same Salah Bar server. The server keeps the address encrypted, sends your Home Assistant only each adhan's time and recording a little before it is due, and keeps a short log of the last sends so the app can show whether they arrived. The app keeps only the address's host name. More: [Adhan on Google Home](https://salah-bar.com/privacy/#google-home). *Remove…* deletes the address and the log on the server, and the adhan times too when no Echo is linked.
 
 This policy covers Salah Bar for Mac, and Salah Bar for iPhone, iPad and
 Apple Watch (the same app, coming to the App Store).
@@ -85,7 +86,7 @@ English · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [ار
   iPhone and iPad share them. They go to Apple's servers under your Apple
   Account and [Apple's privacy policy](https://www.apple.com/legal/privacy/);
   the developer has no access to them. The version downloaded from GitHub has
-  no iCloud.
+  no iCloud. Your hadith bookmarks, your Library bookmarks, highlights, notes, sticky notes, collections and reading places, your favourite duas and, with *Keep My Imports in Google Drive* on, the list of your imported books (titles and authors) go the same way.
 - **The sync file** (every version, off until you turn it on). *Settings →
   Sync file* lets you keep a file named "Salah Bar sync.json" in a cloud drive
   of your choice (iCloud Drive, Google Drive, OneDrive, Dropbox, Nextcloud…)
@@ -97,7 +98,7 @@ English · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [ار
   tasbih, the adhkar and Al-Kahf marks, the zakat sheet and, for sisters, the
   cycle log. Salah Bar only reads and writes that one file. Where it goes is
   between you and the drive you chose, under that service's privacy policy;
-  the developer never sees it.
+  the developer never sees it. It also holds your hadith bookmarks, your Library bookmarks, highlights, notes, sticky notes, collections and reading places, your favourite duas and, with *Keep My Imports in Google Drive* on, the list of your imported books (titles and authors).
 - **Google Drive** (every version, off until you turn it on). *Settings → Sync →
   Sync with Google Drive* lets you sign in with Google instead of choosing a
   file. Salah Bar then asks Google for one permission only, to keep its own file
@@ -118,7 +119,7 @@ English · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [ار
   Policy](https://developers.google.com/terms/api-services-user-data-policy),
   including the Limited Use requirements: it only reads and writes its own sync
   file in your Drive, to sync your devices, and never uses it for anything else
-  or passes it to anyone.
+  or passes it to anyone. If you turn on *Settings → Sync → Keep My Imports in Google Drive* (off until you do), Salah Bar also keeps in the same hidden folder a copy of each book you imported, in its own reading format, with its cover, so your other devices can download it; the file names carry no titles, and a book over 50 MB stays on the device. Books from Salah Bar's own library are never uploaded. *Remove My Data from Drive* deletes these books too.
 - **Speakers** (Mac, off until you turn it on). *Settings → Notifications →
   Speakers* finds the Google Cast and Sonos speakers on your home network and
   plays the adhan on them. For each adhan the Mac offers that one audio file
@@ -151,7 +152,7 @@ device's IP address.
 | **The Islamic library** (GitHub: this project's `library-data` release) | Only when you open Library (More → Library, or Library… in the Mac menu): its list of books, at most once a week; and a book you choose to download | Requests for those files (the books, copied to this project's release with their rights holders' permission); nothing about you is sent, and searching happens on your device. Bookmarks, notes and where you are in a book sync only through the sync you turned on |
 | **Your mosque's website** (the link you give) or **islamic.app** (api.islamic.app) | Only with *Iqama times from your mosque* on (Settings → Iqama): when you save the link, when you tap *Refresh now*, and once a week | A request for the iqama timetable at that link (or that islamic.app mosque); nothing is sent with it |
 | **Diyanet** (dinhizmetleri.diyanet.gov.tr; www.turkiye.gov.tr), **DITIB** (www.ditib.de), **JAIS** (e-khutbah.jais.gov.my), **JAKIM** (www.islam.gov.my), **Kuwait's Ministry of Awqaf** (www.awqaf.gov.kw, content.awqaf.gov.kw), **Morocco's Ministry of Habous** (www.habous.gov.ma), **Islamic Network** (sermons.islamic.network, cdn.islamic.network: the UAE's) | Only for *This week's khutbah* on the iPhone: when you open it, and when Today shows its card on a Thursday or Friday, for the country it follows (the one you chose, or the city on show's, worked out on your phone); and when you open a khutbah's text (for JAKIM and Kuwait, the sermon's own page first, to find its PDF), Word file or recording | A request for that authority's list of khutbahs and for the files you open or download; nothing about you or where you are. Egypt's and Singapore's pages open in Salah Bar's own browser view, like any web page you visit |
-| **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Only with *Sync with Google Drive* on: when you sign in, and at each sync | Your sign-in, on Google's own page, and the sync file described above, to and from your own Drive |
+| **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Only with *Sync with Google Drive* on: when you sign in, and at each sync | Your sign-in, on Google's own page, and the sync file described above, to and from your own Drive; with *Keep My Imports in Google Drive* on, your imported books and their covers |
 | **Your country's religious authority** (dinhizmetleri.diyanet.gov.tr with e-Devlet's copy at www.turkiye.gov.tr, ditib.de, e-khutbah.jais.gov.my) | Only with *This week's khutbah* on (iPhone, iPad and Android): when you open its screen (at most once an hour), and on Thursday and Friday until the week's sermon is in | A request for the authority's list of sermons, and for the PDF or recording you open or download |
 | **YouTube** (www.youtube.com) | With Türkiye's (Diyanet's) khutbah list, at the same times | A request for the public feed of Salah Bar's own YouTube channel, to find the week's khutbah video; no account, no key, no cookies |
 | **YouTube's player** (www.youtube-nocookie.com) | Only when you tap *Watch* on a week's khutbah | The video plays in YouTube's privacy-enhanced player inside the app; Salah Bar sends nothing about you, and [Google's privacy policy](https://policies.google.com/privacy) applies to the player |
@@ -196,7 +197,7 @@ developer.
 
 ## Children
 
-Salah Bar has no accounts and asks no one, including children, for personal information. The developer receives no data from anyone, apart from the adhan times of a linked Amazon Echo; Amazon Kids profiles can't use the Alexa skill.
+Salah Bar has no accounts and asks no one, including children, for personal information. The developer receives no data from anyone, apart from the adhan times of a linked Amazon Echo or Google Home; Amazon Kids profiles can't use the Alexa skill.
 
 ## Changes
 

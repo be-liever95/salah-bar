@@ -209,6 +209,46 @@ made in its `source` header, and the reader shows its credit line.
   under the same licence.
 - ***The Confessions of al-Ghazzali***, translated by Claud Field (John Murray,
   1909): in the public domain.
+- **Turkish classics of faith** (Süleyman Çelebi's *Mevlid-i Şerif*, poems of
+  Yunus Emre and Mehmed Âkif Ersoy, hymns and prayers by Ahmed Yesevî, Eşrefoğlu
+  Rûmî, Fuzûlî, Niyâzî-i Mısrî, Abdülahad Nûrî, Erzurumlu İbrahim Hakkı, Sultan
+  Selim III (İlhâmî), Sâmî and Ziya Paşa, and two folk hymns; all in the public
+  domain), as transcribed by Vikikaynak's contributors
+  ([tr.wikisource.org](https://tr.wikisource.org)),
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each book file
+  lists the pages and revisions it was made from. Converted from the pages'
+  wikitext for Salah Bar (page headers, notices, categories and links removed;
+  the editor's verse numbers dropped from the *Su Kasidesi*; a few typing errors
+  in the *Mevlid* corrected, each listed in the book file), and under the same
+  licence.
+- ***Fī Ẓilāl al-Qurʾān*** (*In the Shade of the Qur'an*) by Sayyid Qutb (d. 1966),
+  in Dar al-Shurūq's edition, as typed by
+  [libarabia](https://github.com/libarabia/qutb-fi_zilal_alquran) (no licence
+  stated). The work has been in the public domain in Egypt, its country of
+  origin, since 2017 (Law 82/2002, art. 160: the author's life + 50 years).
+  Converted for Salah Bar: the text, headings, print pages and footnotes kept;
+  Muhammad Qutb's foreword, title pages, the notes where one part ends and the
+  next begins, and the contents lists removed.
+- **Tafsir translations from [QuranEnc.com](https://quranenc.com)**, republished
+  unchanged under its terms (credited, with the version, kept up to date):
+  al-Saʿdī's *Taysīr al-Karīm al-Raḥmān* in Urdu, Turkish, Persian, Indonesian
+  and Russian (version 1.0.0), and *al-Mukhtaṣar fī Tafsīr al-Qurʾān al-Karīm*
+  by the Tafsir Center for Quranic Studies in its Arabic original and in Turkish,
+  Persian, Indonesian, French, Spanish, Russian and Bengali (QuranEnc gives it no
+  version number; the translations downloaded 7 December 2026, the Arabic 8
+  December 2026). Laid out for the reader only: surahs as chapters,
+  passages as sections.
+- ***The Messenger of Islam, Muhammad ﷺ*** by Prof. Muhammad ibn Abdullah
+  al-Suhaym, in Turkish, English, Urdu, Persian, Indonesian, Malay, German,
+  French, Spanish, Russian and Bengali, from [IslamHouse.com](https://islamhouse.com),
+  which publishes it free for anyone to read and share and states no reuse terms
+  (translations by Rowad Translation Center where IslamHouse names a translator).
+  Each book file names its IslamHouse page and Word file. Converted from the Word
+  files for Salah Bar (title page, images and contents list removed); the words
+  are unchanged.
+- ***The Life of Mohammad, the Prophet of Allah*** by Étienne (Nasreddine) Dinet
+  and Sliman ben Ibrahim (The Paris Book Club, 1918): in the public domain.
+  Ornamental pages and illustrations are not included.
 
 ## Share-card photographs (iPhone and iPad)
 The 30 nature photographs behind the share cards' *Nature* style

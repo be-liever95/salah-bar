@@ -4,10 +4,11 @@
 
 **Ringkasnya: tiada akaun, analitik, iklan atau penjejakan.** Tetapan anda,
 lokasi anda dan log solat anda kekal di peranti anda sendiri. Pembangun tidak
-menerima sebarang data anda, kecuali waktu azan yang anda hantar ke pelayan
-Salah Bar sendiri jika anda memautkan Amazon Echo (di bawah).
+menerima sebarang data anda, kecuali waktu azan yang anda hantar ke pelayan Salah Bar sendiri jika anda memautkan Amazon Echo, serta alamat Home Assistant anda dan waktu azan jika anda menyambungkan Google Home (di bawah).
 
-**Amazon Echo** (Mac dan iPhone; tiada apa yang dihantar sehingga anda memautkan Echo di Tetapan → Rumah Pintar → Amazon Echo): Echo tidak boleh mengambil audio daripada Mac atau telefon anda, jadi Salah Bar menghantar waktu azan akan datang bagi bandar yang anda pilih untuk Echo, dan azan mana yang dimainkan (rakaman anda sendiri, jika anda memilihnya), ke pelayan Salah Bar sendiri di Cloudflare, yang memulakan azan pada Echo anda melalui kemahiran Alexa Salah Bar. Inilah satu-satunya keadaan pelayan pembangun menerima data anda. Apa yang disimpannya, apa yang diterima Amazon dan cara memadamnya: [Adhan on Amazon Echo](https://salah-bar.com/privacy/#alexa). *Nyahpaut* memadam semuanya.
+**Amazon Echo** (Mac dan iPhone; tiada apa yang dihantar sehingga anda memautkan Echo di Tetapan → Rumah Pintar → Amazon Echo): Echo tidak boleh mengambil audio daripada Mac atau telefon anda, jadi Salah Bar menghantar waktu azan akan datang bagi bandar yang anda pilih untuk Echo, dan azan mana yang dimainkan (rakaman anda sendiri, jika anda memilihnya), ke pelayan Salah Bar sendiri di Cloudflare, yang memulakan azan pada Echo anda melalui kemahiran Alexa Salah Bar. Hanya dalam keadaan ini dan dengan Google Home (di bawah) pelayan pembangun menerima data anda. Apa yang disimpannya, apa yang diterima Amazon dan cara memadamnya: [Adhan on Amazon Echo](https://salah-bar.com/privacy/#alexa). *Nyahpaut* memadam semuanya.
+
+**Google Home melalui Home Assistant** (Mac dan iPhone; tiada apa yang dihantar sehingga anda menyambungkannya di Tetapan → Rumah Pintar → Google Home): Google tidak membenarkan apl memainkan bunyinya sendiri pada pembesar suara Nest dari internet, jadi Salah Bar menghantar alamat webhook Home Assistant anda, waktu azan akan datang bagi bandar rumah anda dan azan mana yang dimainkan ke pelayan Salah Bar yang sama. Pelayan menyimpan alamat itu secara tersulit, menghantar kepada Home Assistant anda hanya waktu dan rakaman setiap azan sejurus sebelum tiba waktunya, dan menyimpan log ringkas penghantaran terakhir supaya apl dapat menunjukkan sama ada ia sampai. Apl hanya menyimpan nama hos alamat itu. Lagi: [Adhan on Google Home](https://salah-bar.com/privacy/#google-home). Jika anda mengalih keluarnya dalam Salah Bar, alamat dan log di pelayan dipadam, dan juga waktu azan jika tiada Echo dipautkan.
 
 Dasar ini merangkumi Salah Bar untuk Mac, dan Salah Bar untuk iPhone, iPad dan
 Apple Watch (aplikasi yang sama, akan tiba di App Store).
@@ -93,7 +94,7 @@ Apple Watch (aplikasi yang sama, akan tiba di App Store).
   Apple) supaya Mac, iPhone dan iPad anda berkongsinya. Data itu pergi ke
   pelayan Apple di bawah Akaun Apple anda dan [dasar privasi
   Apple](https://www.apple.com/legal/privacy/); pembangun tiada akses
-  kepadanya. Versi yang dimuat turun daripada GitHub tiada iCloud.
+  kepadanya. Versi yang dimuat turun daripada GitHub tiada iCloud. Penanda hadis, penanda buku, serlahan, nota, nota lekat, koleksi dan kedudukan bacaan dalam Perpustakaan, doa kegemaran anda dan, jika *Simpan Import Saya dalam Google Drive* dihidupkan, senarai buku yang anda import (tajuk dan pengarang) turut melalui jalan yang sama.
 - **Fail segerak** (setiap versi, dimatikan sehingga anda menghidupkannya).
   *Tetapan → Fail segerak* membolehkan anda menyimpan fail bernama "Salah Bar
   sync.json" dalam pemacu awan pilihan anda (iCloud Drive, Google Drive,
@@ -106,7 +107,7 @@ Apple Watch (aplikasi yang sama, akan tiba di App Store).
   zikir dan al-Kahfi, helaian zakat dan, untuk muslimah, log kitaran. Salah
   Bar hanya membaca dan menulis fail yang satu itu. Ke mana fail itu pergi
   adalah antara anda dan pemacu yang anda pilih, di bawah dasar privasi
-  perkhidmatan itu; pembangun tidak pernah melihatnya.
+  perkhidmatan itu; pembangun tidak pernah melihatnya. Fail ini juga menyimpan penanda hadis, penanda buku, serlahan, nota, nota lekat, koleksi dan kedudukan bacaan dalam Perpustakaan, doa kegemaran anda dan, jika *Simpan Import Saya dalam Google Drive* dihidupkan, senarai buku yang anda import (tajuk dan pengarang).
 - **Google Drive** (setiap versi, dimatikan sehingga anda menghidupkannya).
   *Tetapan → Segerak → Segerakkan dengan Google Drive* membolehkan anda log
   masuk dengan Google dan bukannya memilih fail. Salah Bar kemudian meminta satu
@@ -131,7 +132,7 @@ Apple Watch (aplikasi yang sama, akan tiba di App Store).
   termasuk keperluan Penggunaan Terhad: ia hanya membaca dan menulis fail
   segeraknya sendiri dalam Drive anda, untuk menyegerakkan peranti anda, dan
   tidak pernah menggunakannya untuk perkara lain atau memberikannya kepada
-  sesiapa.
+  sesiapa. Jika anda menghidupkan *Tetapan → Penyegerakan → Simpan Import Saya dalam Google Drive* (dimatikan sehingga anda menghidupkannya), Salah Bar juga menyimpan dalam folder tersembunyi yang sama salinan setiap buku yang anda import, dalam format bacaannya sendiri, bersama kulitnya, supaya peranti anda yang lain boleh memuat turunnya; nama fail tidak membawa tajuk, dan buku melebihi 50 MB kekal pada peranti. Buku daripada perpustakaan Salah Bar sendiri tidak pernah dimuat naik. *Buang Data Saya daripada Drive* turut memadam buku-buku ini.
 - **Pembesar suara** (Mac, dimatikan sehingga anda menghidupkannya). *Tetapan
   → Pemberitahuan → Pembesar suara* mencari pembesar suara Google Cast dan
   Sonos dalam rangkaian rumah anda dan memainkan azan padanya. Bagi setiap
@@ -166,7 +167,7 @@ permintaan web, ia melihat alamat IP peranti anda.
 | **Perpustakaan Islam** (GitHub: keluaran `library-data` projek ini) | Hanya apabila anda membuka Perpustakaan (Lagi → Perpustakaan, atau Perpustakaan… dalam menu Mac): senarai bukunya, paling kerap seminggu sekali; dan buku yang anda pilih untuk dimuat turun | Permintaan untuk fail tersebut (buku-buku, disalin ke keluaran projek ini dengan izin pemegang haknya); tiada maklumat tentang anda dihantar, dan carian dibuat pada peranti anda. Penanda, nota dan kedudukan bacaan hanya berpindah melalui penyegerakan yang anda hidupkan |
 | **Laman web masjid anda** (pautan yang anda berikan) atau **islamic.app** (api.islamic.app) | Hanya apabila *Waktu iqamah dari masjid anda* dihidupkan (Seting → Iqamah): apabila anda menyimpan pautan, apabila anda mengetik *Muat semula sekarang*, dan seminggu sekali | Permintaan jadual iqamah pada pautan itu (atau masjid itu di islamic.app); tiada apa-apa lagi dihantar |
 | **Diyanet** (dinhizmetleri.diyanet.gov.tr; www.turkiye.gov.tr), **DITIB** (www.ditib.de), **JAIS** (e-khutbah.jais.gov.my), **JAKIM** (www.islam.gov.my), **Kementerian Wakaf Kuwait** (www.awqaf.gov.kw, content.awqaf.gov.kw), **Kementerian Habous Maghribi** (www.habous.gov.ma), **Islamic Network** (sermons.islamic.network, cdn.islamic.network: the UAE's) | Hanya untuk *Khutbah minggu ini* pada iPhone: apabila anda membukanya, dan apabila Hari Ini memaparkan kadnya pada hari Khamis atau Jumaat, untuk negara yang diikutinya (yang anda pilih, atau negara bandar yang dipaparkan, ditentukan pada telefon anda); dan apabila anda membuka teks khutbah (bagi JAKIM dan Kuwait, halaman khutbah itu dahulu, untuk mencari PDFnya), fail Word atau rakamannya | Permintaan senarai khutbah pihak berkuasa itu dan fail yang anda buka atau muat turun; tiada apa-apa tentang anda atau lokasi anda. Halaman Mesir dan Singapura dibuka dalam paparan pelayar Salah Bar sendiri, seperti mana-mana laman web yang anda lawati |
-| **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Hanya apabila *Segerakkan dengan Google Drive* dihidupkan: semasa anda log masuk, dan pada setiap penyegerakan | Log masuk anda, pada halaman Google sendiri, dan fail segerak yang diterangkan di atas, ke dan dari Drive anda sendiri |
+| **Google** (accounts.google.com, oauth2.googleapis.com, www.googleapis.com) | Hanya apabila *Segerakkan dengan Google Drive* dihidupkan: semasa anda log masuk, dan pada setiap penyegerakan | Log masuk anda, pada halaman Google sendiri, dan fail segerak yang diterangkan di atas, ke dan dari Drive anda sendiri; jika *Simpan Import Saya dalam Google Drive* dihidupkan, buku yang anda import dan kulitnya |
 | **Badan agama negara anda** (dinhizmetleri.diyanet.gov.tr berserta salinannya di e-Devlet www.turkiye.gov.tr, ditib.de, e-khutbah.jais.gov.my) | Hanya apabila *Khutbah minggu ini* dihidupkan (iPhone, iPad dan Android): apabila anda membuka skrinnya (paling kerap sejam sekali), dan pada hari Khamis dan Jumaat sehingga khutbah minggu itu diterbitkan | Permintaan senarai khutbah badan itu, serta PDF atau rakaman yang anda buka atau muat turun |
 | **YouTube** (www.youtube.com) | Bersama senarai khutbah Turkiye (Diyanet), pada masa yang sama | Permintaan suapan awam saluran YouTube milik Salah Bar sendiri, untuk mencari video khutbah minggu itu; tiada akaun, kunci atau kuki |
 | **Pemain YouTube** (www.youtube-nocookie.com) | Hanya apabila anda mengetik *Tonton* pada khutbah sesuatu minggu | Video dimainkan dalam pemain YouTube dengan privasi dipertingkat di dalam aplikasi; Salah Bar tidak menghantar apa-apa tentang anda, dan [dasar privasi Google](https://policies.google.com/privacy) terpakai pada pemain itu |
@@ -195,7 +196,7 @@ dikaitkan dengan anda atau dihantar kepada pembangun.
 
 ## Kanak-kanak
 
-Salah Bar tiada akaun dan tidak meminta maklumat peribadi daripada sesiapa, termasuk kanak-kanak. Pembangun tidak menerima data daripada sesiapa, selain waktu azan Amazon Echo yang dipautkan; profil Amazon Kids tidak boleh menggunakan skill Alexa.
+Salah Bar tiada akaun dan tidak meminta maklumat peribadi daripada sesiapa, termasuk kanak-kanak. Pembangun tidak menerima data daripada sesiapa, selain waktu azan Amazon Echo yang dipautkan atau Google Home; profil Amazon Kids tidak boleh menggunakan skill Alexa.
 
 ## Perubahan
 
