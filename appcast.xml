@@ -5,6 +5,15 @@
     <link>https://github.com/be-liever95/salah-bar</link>
     <description>Salah Bar updates</description>
     <item>
+      <title>Salah Bar 2.44.0</title>
+      <pubDate>Tue, 15 Dec 2026 12:15:40 +0300</pubDate>
+      <sparkle:version>954</sparkle:version>
+      <sparkle:shortVersionString>2.44.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>The printed Mushaf, as printed.</b> On printed pages the margins now mark each quarter, hizb, juz and sajdah in the print's own words, and the Shamarly pages carry the printed book's page numbers. The header's quarter is right on pages where an ayah runs over.</li><li>Library: a hadith note's grade shows only when the note states it exactly.</li><li>Turkish keeps the 24-hour clock when following the system.</li></ul>]]></description>
+      <enclosure url="https://github.com/be-liever95/salah-bar/releases/download/v2.44.0/Salah-Bar-2.44.0.dmg" sparkle:edSignature="Amark7Qh/2C5hIFg4ykC4HtzeVRhmu/sRUoifmfNjAAjA2BmjoeqTveFoQ45euHPzB1ZwJRGjp1cTFxCeYqyCQ==" length="85701217" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Salah Bar 2.43.0</title>
       <pubDate>Mon, 14 Dec 2026 17:56:05 +0300</pubDate>
       <sparkle:version>928</sparkle:version>
