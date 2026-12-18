@@ -5,6 +5,15 @@
     <link>https://github.com/be-liever95/salah-bar</link>
     <description>Salah Bar updates</description>
     <item>
+      <title>Salah Bar 2.45.0</title>
+      <pubDate>Fri, 18 Dec 2026 11:00:49 +0300</pubDate>
+      <sparkle:version>964</sparkle:version>
+      <sparkle:shortVersionString>2.45.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Each Echo, its own way.</b> Give each Amazon Echo its own volume and its own dua after the adhan (now separate from the Duas switch), choose which routines play on which Echo with your own repeat counts, and hear the morning and evening adhkar at their sunnah times. In Settings → Smart Home → Amazon Echo.</li></ul>]]></description>
+      <enclosure url="https://github.com/be-liever95/salah-bar/releases/download/v2.45.0/Salah-Bar-2.45.0.dmg" sparkle:edSignature="RaExdHtchfRcErp2chFOHocyyS/WvXmk9WZehL2agZ4fImXBbUXrtmzPcnBBwhoc6wtnEw/VhgEjcEEQlTjDDQ==" length="86003176" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Salah Bar 2.44.0</title>
       <pubDate>Tue, 15 Dec 2026 12:15:40 +0300</pubDate>
       <sparkle:version>954</sparkle:version>
