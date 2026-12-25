@@ -72,6 +72,15 @@ Waleed Ibrahim) and the **IndoPak** mushaf (which that project uses with permiss
 of SHL Info Systems). They are downloaded only when a style is used, never bundled,
 and not covered by Salah Bar's license. No license is published for these images.
 
+The **Madani 1441** style shows the Madani mushaf's 1441 AH print (Hafs) from the digital copy
+the **King Fahd Glorious Qur'an Printing Complex** publishes on its own site
+(https://qurancomplex.gov.sa/mushaf-printing, `1441-mushaf-hafs-ai.zip`), used with the
+Complex's permission: each page's text block is drawn from that copy without any change
+(`scripts/gen-madani-1441.py`, which also works out where each ayah is), downloaded only when
+the style is used and never bundled. The mushaf and its handwriting belong to the Complex, which
+keeps all rights in them; they are shown free of charge, may not be used for any commercial
+purpose or income, and are not covered by Salah Bar's license.
+
 Where each page of the Madani mushaf begins, for the daily wird
 (`QuranPagesGenerated.swift`, made by `scripts/gen-quran-pages.py`), is from
 Tanzil's **Quran Metadata** (version 1.0), Copyright (C) 2008–2009 Tanzil.info,
@@ -249,6 +258,36 @@ made in its `source` header, and the reader shows its credit line.
 - ***The Life of Mohammad, the Prophet of Allah*** by Étienne (Nasreddine) Dinet
   and Sliman ben Ibrahim (The Paris Book Club, 1918): in the public domain.
   Ornamental pages and illustrations are not included.
+
+## The Risale-i Nur (More → Library)
+Bediüzzaman Said Nursî's *Risale-i Nur Külliyatı*, downloaded on demand from
+this project's `library-data` release; nothing is bundled. Each edition's credit
+line and source page show in the reader.
+
+- **Turkish:** the Diyanet İşleri Başkanlığı *asıl nüsha* text (2016) as
+  published by Hizmet Vakfı and Envar Neşriyat
+  ([risalekulliyati.com](https://www.risalekulliyati.com)). Hizmet Vakfı told
+  us in December 2026 that no written permission is needed for its use in the
+  app.
+- **Arabic** (İhsan Kasım es-Salihi's translation), **English**, **Spanish**
+  and **Russian:** from İstanbul İlim ve Kültür Vakfı
+  ([iikv.org](https://iikv.org)), credited and linked on every book. Converted
+  for Salah Bar: chapters and print page numbers kept; iikv's credits and
+  contents pages removed; some volumes split to match the Turkish books (الملاحق
+  into the Barla, Kastamonu and Emirdağ Lâhikas; four parts of صيقل الإسلام into
+  the Küçük Kitaplar). The words are unchanged.
+- **Harakat on the Arabic:** in the Words, Letters and Flashes, from Hizmet
+  Vakfı's hand-vowelled edition ([said-nursi.com](https://said-nursi.com));
+  passages it lacks, and the other books, were vowelled by computer with
+  [CATT](https://github.com/abjadai/catt) (Apache-2.0; only its output is
+  published), and the reader says so. The edition's own text is unchanged.
+- **Audiobooks:** Hizmet Vakfı's recordings, streamed from their own sites
+  (risalekulliyati.com, rasaelalnour.com); nothing is copied. Our files only
+  say which recording belongs to which chapter and when each paragraph begins,
+  timed with faster-whisper (MIT).
+- **Sentence pairing** between the editions was computed with LaBSE
+  (Apache-2.0); **hadith sources** come from es-Salihi's footnotes and this
+  project's hadith library.
 
 ## Share-card photographs (iPhone and iPad)
 The 30 nature photographs behind the share cards' *Nature* style

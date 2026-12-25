@@ -5,6 +5,15 @@
     <link>https://github.com/be-liever95/salah-bar</link>
     <description>Salah Bar updates</description>
     <item>
+      <title>Salah Bar 2.46.0</title>
+      <pubDate>Fri, 25 Dec 2026 16:48:30 +0300</pubDate>
+      <sparkle:version>973</sparkle:version>
+      <sparkle:shortVersionString>2.46.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Madani 1441, the Complex's own pages.</b> A new Mushaf style: the 1441 print of the Madani Mushaf, from the King Fahd Glorious Qur'an Printing Complex's own release and used with its permission. Click an ayah to play, bookmark or share it, as on the other printed pages. Choose it under Style in the Mushaf's menu.</li><li>The Library reader keeps its page inside the window.</li></ul>]]></description>
+      <enclosure url="https://github.com/be-liever95/salah-bar/releases/download/v2.46.0/Salah-Bar-2.46.0.dmg" sparkle:edSignature="veys9oqMAyQIy3UjLVT9fIwKLKFr+oSe8znFl13oWh66rk/onb+/3pY/E9h7EC83KiOQgzd0BmoqA1wDUGInAg==" length="86294334" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Salah Bar 2.45.0</title>
       <pubDate>Fri, 18 Dec 2026 11:00:49 +0300</pubDate>
       <sparkle:version>964</sparkle:version>
