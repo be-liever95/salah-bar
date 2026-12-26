@@ -5,6 +5,15 @@
     <link>https://github.com/be-liever95/salah-bar</link>
     <description>Salah Bar updates</description>
     <item>
+      <title>Salah Bar 2.46.1</title>
+      <pubDate>Sat, 26 Dec 2026 21:23:56 +0300</pubDate>
+      <sparkle:version>983</sparkle:version>
+      <sparkle:shortVersionString>2.46.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>A new frame for the Mushaf.</b> Text pages now sit in a braided gold border, in light and dark.</li><li><b>Turkish style, closer to the Turkish mushaf.</b> Its text now uses the simpler spelling, nearer to what readers in Turkey know.</li><li>Pause marks stay with their word instead of starting the next line.</li><li>Amazon Echo keeps its own city, even when another of your devices sends the times or you travel.</li></ul>]]></description>
+      <enclosure url="https://github.com/be-liever95/salah-bar/releases/download/v2.46.1/Salah-Bar-2.46.1.dmg" sparkle:edSignature="m1HVhm7hFChnk7Jc+R3mLffZPgSuNjS3u9OY1ZEKiCLR9Bvrfmw7940p/fkFs58s3AmhS2kGdqJS9syR49doAQ==" length="86340160" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Salah Bar 2.46.0</title>
       <pubDate>Fri, 25 Dec 2026 16:48:30 +0300</pubDate>
       <sparkle:version>973</sparkle:version>
