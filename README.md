@@ -27,7 +27,7 @@ and lets you listen to the Quran from 242 reciters.
 - 🗣 **Siri and Shortcuts**: "When is Asr in Salah Bar", "Play Surah Al-Kahf in Salah Bar"; on macOS 26, **Next Prayer**, **Mark Prayed** and **Stop Adhan** as Control Center controls
 - 🔍 **Settings you can search**: find any setting by name, with anything that needs your attention at the top, and **What's new** after each update
 - ⚡ **A flash you won't miss**: a green glow pulses around your screen and the menu bar icon blinks before the adhan (**Stop Flashing** when you've seen it)
-- 🖥 **Desktop widgets** in Small, Medium and Large, and the next prayer's name in **calligraphy**
+- 🖥 **Desktop widgets** in Small, Medium and Large, and the next prayer's name in **calligraphy**, with the **weather** at each prayer if you turn it on
 - 📖 **A rotating ayah or dua**: 42 ayahs, Quranic duas and hadiths, changing every 15 minutes to once a day
 - ✨ **Dhikr cards**: now and then a quiet card with a dhikr or dua from the Quran and Sunnah, at the hours you choose, never during meetings ([more](#dhikr-cards))
 - 📖 **A floating Mushaf**: the page being recited, above your other windows, with the ayah highlighted as the reciter reads it; text or printed pages (Madani, Madani 1441, Shamarly, IndoPak), one page or two; click an ayah to play from it ([more](#the-floating-mushaf))
@@ -1051,6 +1051,10 @@ The **Calligraphy** widget (Small or Medium) shows the next prayer's name in lar
 Thuluth letters with the countdown. Right-click it → **Edit Widget** to choose its style
 (living sky, gold or solid), the name in Arabic or your language, and the script:
 Thuluth, Nastaliq, Ruqʿah or Naskh.
+
+With **Show the weather** on (**Settings → Appearance**, off by default), the widgets also
+show the temperature now, the day's high and low, and the forecast at each prayer. Your
+location, rounded to about 10 km, goes to Open-Meteo for it ([privacy](PRIVACY.md)).
 
 The widgets turn green during the flash warning, and show a **Stop Adhan**
 button while the adhan plays. For two minutes after each prayer begins, the

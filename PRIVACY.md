@@ -139,7 +139,7 @@ device's IP address.
 |---|---|---|
 | **Apple** (location services) | When your location changes | Your coordinates, to turn them into a place name such as "Manisa, TR" ([Apple's privacy policy](https://www.apple.com/legal/privacy/) applies) |
 | **Apple Maps** | When you search for a city in Settings, and when you open *Nearby mosques* beside the Qibla | The text you type, or your location, to find the city or the mosques around it (Apple's privacy policy applies) |
-| **Open-Meteo** (api.open-meteo.com) | Only with *Show the weather* on (Settings → Appearance): when you turn it on, then at most every 30 minutes while the app is open | Your location rounded to 0.1° (about 10 km), to get the current weather there; nothing else is sent with it |
+| **Open-Meteo** (api.open-meteo.com) | Only with *Show the weather* on (Settings → Appearance): when you turn it on, then at most every 30 minutes while the app is open | Your location rounded to 0.1° (about 10 km), to get the current weather and the next days' forecast there; nothing else is sent with it |
 | **Gold and silver prices** (cdn.jsdelivr.net, latest.currency-api.pages.dev: the free fawazahmed0 currency API) | Only with *Get prices from the internet* on (the zakat sheet; on by default): when you open the zakat sheet, at most every 6 hours | Requests for the day's gold and silver price lists, each in every currency at once; nothing about you, your currency or your sheet is sent |
 | **mp3quran.net** | Only when you use the Quran player, the Mushaf, Hifz mode or Radio | Requests for the reciters list (at most once a week), for the surahs you play or download, and for the ayah timings that highlight the ayah being recited; with Radio, the stations list (at most once a week, when you open Radio) and the station you listen to, streamed from their own qurango.net |
 | **EveryAyah.com** | Only in Hifz mode, for reciters that mp3quran.net has no ayah timings for | Requests for the ayahs you repeat, one file per ayah |
@@ -167,10 +167,10 @@ times are calculated on your device, not downloaded. Diyanet's list of Friday se
 the next prayer and in the widgets is worked out on the device from the prayer
 times. If you turn on *Show the weather* (Settings → Appearance), Salah Bar
 first says what it will send, then asks Open-Meteo (open-meteo.com) for the
-current weather at your location rounded to 0.1° (about 10 km), at most every
-30 minutes while the app is open (on the Mac, while it runs), with no account,
-key, cookie or identifier. The answer (clouds, rain, snow…) stays on the device
-and is shared with its widgets. Turning the switch off stops the requests and
+current weather and the next days' forecast at your location rounded to 0.1°
+(about 10 km), at most every 30 minutes while the app is open (on the Mac,
+while it runs), with no account, key, cookie or identifier. The answer
+(temperature, clouds, rain, snow…) stays on the device and is shared with its widgets. Turning the switch off stops the requests and
 forgets the last answer. Open-Meteo's terms and privacy policy apply to the
 request; its weather data is CC BY 4.0.
 

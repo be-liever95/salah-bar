@@ -5,6 +5,15 @@
     <link>https://github.com/be-liever95/salah-bar</link>
     <description>Salah Bar updates</description>
     <item>
+      <title>Salah Bar 2.48.0</title>
+      <pubDate>Tue, 29 Dec 2026 21:43:17 +0300</pubDate>
+      <sparkle:version>1017</sparkle:version>
+      <sparkle:shortVersionString>2.48.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>The weather in your prayer widgets.</b> Turn on Show the weather in Settings → Appearance, and the widgets show the temperature now, the day's high and low, and the forecast at each prayer. The Calligraphy widget shows the temperature too. Off by default: when it's on, your location rounded to about 10 km goes to Open-Meteo.</li><li><b>A brighter living sky.</b> A clearer blue by day, a golden sun and a softer daytime moon, in the panel and the widgets.</li></ul>]]></description>
+      <enclosure url="https://github.com/be-liever95/salah-bar/releases/download/v2.48.0/Salah-Bar-2.48.0.dmg" sparkle:edSignature="CgwnPLGIp15OtrnGEeA8U7n1YemrLWDdjm86yUbB6K0nVzkYTMl4WmJcOKK9kC2kk9SP02lwX2H18O3CFw+wDg==" length="87847460" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Salah Bar 2.47.0</title>
       <pubDate>Tue, 29 Dec 2026 17:25:19 +0300</pubDate>
       <sparkle:version>1010</sparkle:version>
