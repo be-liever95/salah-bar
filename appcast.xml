@@ -5,6 +5,15 @@
     <link>https://github.com/be-liever95/salah-bar</link>
     <description>Salah Bar updates</description>
     <item>
+      <title>Salah Bar 2.47.0</title>
+      <pubDate>Tue, 29 Dec 2026 17:25:19 +0300</pubDate>
+      <sparkle:version>1010</sparkle:version>
+      <sparkle:shortVersionString>2.47.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>The next prayer in calligraphy.</b> A new Calligraphy desktop widget: the next prayer's name in large Thuluth letters, with the countdown. Edit the widget to choose its style (living sky, gold or solid), the name in Arabic or your language, and the script: Thuluth, Nastaliq, Ruqʿah or Naskh.</li><li>Shamarly pages fill the height of a tall window or screen.</li><li>Large text in the Mushaf window keeps its word spacing.</li><li>Calendar: Salah Bar asks before adding prayer times to a calendar that others may see.</li></ul>]]></description>
+      <enclosure url="https://github.com/be-liever95/salah-bar/releases/download/v2.47.0/Salah-Bar-2.47.0.dmg" sparkle:edSignature="8edstE/l+B/tgfA1j6hFttHg1p8PKANKqzvsRyUm9hHmoXIjOXbCPqZUKK8okBnkBKgiqHBx6HJaX3HUD+E2CA==" length="87624365" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Salah Bar 2.46.1</title>
       <pubDate>Sat, 26 Dec 2026 21:23:56 +0300</pubDate>
       <sparkle:version>983</sparkle:version>

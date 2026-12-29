@@ -114,6 +114,20 @@ beside its font (`<family>-OFL.txt`):
 [Reem Kufi](https://github.com/aliftype/reem-kufi) (Khaled Hosny, Santiago Orozco),
 [El Messiri](https://github.com/Jovanny-Lemonad/El-Messiri) (Jovanny Lemonad, Mohamed Gaber).
 
+## Calligraphy widget fonts (iPhone, iPad, Mac)
+
+The Calligraphy widget draws the prayer's name in Aref Ruqaa, El Messiri and
+Amiri (above) and in two more fonts, bundled unmodified from
+[Google Fonts](https://github.com/google/fonts) under the
+[SIL Open Font License 1.1](https://openfontlicense.org); each licence text ships
+with the widget:
+[Gulzar](https://github.com/googlefonts/gulzar) (The Gulzar Project Authors) and
+[Galada](https://github.com/googlefonts/galada) (Jeremie Hornus, Yoann Minet,
+Juan Bruce; Pablo Impallari; Alexei Vanyashin).
+
+Its Thuluth is Apple's Diwan Thuluth (Diwan Software Ltd.), used from the
+system and not bundled.
+
 ## The Sign in with Google button
 
 The Sign in with Google button follows Google's
